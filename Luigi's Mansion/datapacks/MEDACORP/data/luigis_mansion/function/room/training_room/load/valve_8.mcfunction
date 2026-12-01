@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:-2,no_dust:1b,no_ai:1b,animation:{frozen:1b}}
+execute positioned 791.0 77 -20.0 rotated 0 0 run function luigis_mansion:spawn_furniture/valve/4_rods

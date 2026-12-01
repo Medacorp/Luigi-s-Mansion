@@ -10,6 +10,8 @@ gamemode adventure @s
 scoreboard players set @a Health 0
 scoreboard players set @s Health 100
 scoreboard players set @s LoadedChunks 0
+tag @e[tag=luigi] remove cannot_be_removed
+tag @e[tag=luigi] add remove_from_existence
 tag @s add portrait_battle
 tag @s remove loaded_chunks
 data modify storage luigis_mansion:data dialogs set value [{name:{namespace:"3ds_remake",id:"portrait_battle/start"},progress:0}]

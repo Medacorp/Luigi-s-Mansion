@@ -15,6 +15,7 @@ scoreboard players set @s TargetTask 0
 scoreboard players set @s TargetTime 0
 data remove entity @s data.target
 data remove entity @s data.target_pos
+data remove entity @s data.previous_path
 data remove entity @s data.path
 scoreboard players reset @s SecondFleeState
 scoreboard players operation @s LastHealth = @s Health

@@ -68,7 +68,6 @@ execute if score #dialog Dialog matches 8 if entity @a[tag=next_dialog_line,limi
 execute if score #dialog Dialog matches 8 if entity @a[tag=next_dialog_line,limit=1] as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.yahmum_baah neutral @s ~ ~ ~ 1
 
 execute if score #dialog Dialog matches 9 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
-execute if score #dialog Dialog matches 9 run function luigis_mansion:room/training_room/turn_lights/off
 execute if score #dialog Dialog matches 9 run scoreboard players add @a[tag=same_room] TrainingRoomScore 0
 
 execute if score #dialog Dialog matches 10 run tag @e[tag=ghost,tag=same_room,tag=hidden,tag=can_spawn,limit=1] add spawn
@@ -117,7 +116,7 @@ execute if score #dialog Dialog matches 12 as @a[tag=same_room] at @s run playso
 execute if score #dialog Dialog matches 54 run scoreboard players set @a[tag=same_room] Health 100
 execute if score #dialog Dialog matches 54 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
 execute if score #dialog Dialog matches 54..149 as @a[tag=same_room] run function luigis_mansion:other/music/set/training_results
-execute if score #dialog Dialog matches 54 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 54 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 54 run scoreboard players operation #training_room TrainingRoomScore > @a[tag=same_room,tag=!spectator] TrainingRoomScore
 execute if score #dialog Dialog matches 54 run summon minecraft:firework_rocket 788 80 -8 {LifeTime:0,Life:0,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{flight_duration:0b,explosions:[{colors:[I;14862336],shape:"small_ball"}]}}}}
 execute if score #dialog Dialog matches 59 run summon minecraft:firework_rocket 788 80 -4 {LifeTime:0,Life:0,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{flight_duration:0b,explosions:[{colors:[I;14862336],shape:"small_ball"}]}}}}
@@ -169,7 +168,7 @@ execute if score #dialog Dialog matches 151..153 as @a[tag=same_room] run functi
 execute if score #dialog Dialog matches 151 run stopsound @a[tag=same_room] neutral
 execute if score #dialog Dialog matches 151 run tag @e[tag=ghost,tag=same_room] add vanish
 execute if score #dialog Dialog matches 151 run tag @e[tag=ghost,tag=same_room] add disappear_on_vanish
-execute if score #dialog Dialog matches 151 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 151 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 151 run scoreboard players set @a[tag=same_room] Health 100
 execute if score #dialog Dialog matches 151 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"extensive_training:dialog.pvp.no_multiplayer.1"}]}
 execute if score #dialog Dialog matches 151 as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.mm_nohjeebeedoggy_ohyah_oydohroh neutral @s ~ ~ ~ 1

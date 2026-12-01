@@ -1,0 +1,2 @@
+execute unless score #mirrored Selected matches 1 run function luigis_mansion:animations/floating_whirlindas/dance_transition/normal/left_arm
+execute if score #mirrored Selected matches 1 run function luigis_mansion:animations/floating_whirlindas/dance_transition/mirrored/left_arm

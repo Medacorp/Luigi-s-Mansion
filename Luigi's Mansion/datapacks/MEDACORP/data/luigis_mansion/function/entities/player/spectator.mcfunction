@@ -7,8 +7,9 @@ execute if entity @s[scores={AnimationProgress=1..}] run function luigis_mansion
 scoreboard players operation #temp ID = @s ID
 execute if entity @s[tag=dead_player] as @e[tag=luigi] if score @s ID = #temp ID run tag @s add this_model
 execute if entity @s[tag=dead_player] unless entity @e[tag=this_model,limit=1] run tag @s remove flipped_gravity
-execute if entity @s[tag=!has_luigi,tag=dead_player] run function luigis_mansion:spawn_entities/luigi
+execute if entity @s[tag=!has_luigi,tag=dead_player] if data storage luigis_mansion:data current_state.luigis_mansion.current_data.mansion_id run function luigis_mansion:spawn_entities/luigi
 execute if entity @s[tag=dead_player] unless entity @e[tag=this_model,limit=1] run function luigis_mansion:room/default_position_in_mansion with storage luigis_mansion:data current_state.luigis_mansion.current_data.mansion_id
+execute if entity @s[tag=dead_player] unless entity @a[tag=!dead_player,limit=1] unless entity @a[gamemode=!spectator,limit=1] run function luigis_mansion:data/back_to_title
 scoreboard players reset #temp ID
 tag @e[tag=this_model] remove this_model
 execute if entity @s[tag=!fully_separated_camera,tag=dead_player] run function luigis_mansion:entities/player/camera/separate

@@ -21,7 +21,8 @@ execute at @s as @a[tag=!same_room] run function luigis_mansion:entities/luigi/m
 
 #Remove loot
 execute as @e run data remove entity @s data.loot_chances
-execute as @e run data remove entity @s data.loot_storage
+execute as @e run data remove entity @s data.loot_storage.drop_at_0
+execute as @e run data remove entity @s data.loot_storage.capture
 execute as @e run data remove entity @s data.loot
 tag @e[tag=pearl_dropper] remove pearl_dropper
 # Remove wind warp and furniture dust
@@ -36,6 +37,7 @@ execute if entity @s[tag=failed_portrait_battle] unless data storage luigis_mans
 tag @s remove portrificationizing
 tag @s remove failed_portrait_battle
 
-execute if entity @s[tag=spectator] run function 3ds_remake:selection_menu/gallery_portrait/end_portrait_battle with storage luigis_mansion:data current_state.luigis_mansion.current_data.portrait_battle.position
+execute if entity @s[gamemode=spectator,tag=dead_player] unless data storage luigis_mansion:data dialogs[0] run function 3ds_remake:selection_menu/gallery_portrait/portrait_battle_results_retry
+execute if entity @s[gamemode=spectator,tag=!dead_player] run function 3ds_remake:selection_menu/gallery_portrait/end_portrait_battle with storage luigis_mansion:data current_state.luigis_mansion.current_data.portrait_battle.position
 tag @e[tag=same_room] remove same_room
 tag @e[tag=exact_same_room] remove exact_same_room

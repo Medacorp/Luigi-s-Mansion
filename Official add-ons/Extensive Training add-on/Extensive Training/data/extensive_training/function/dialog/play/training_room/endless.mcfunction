@@ -43,7 +43,6 @@ execute if score #dialog Dialog matches 4 run scoreboard players set #training_r
 
 execute if score #dialog Dialog matches 5 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
 execute if score #dialog Dialog matches 5 run scoreboard players set #training_room TrainingRoomScore 0
-execute if score #dialog Dialog matches 5 run function luigis_mansion:room/training_room/turn_lights/off
 
 execute if score #dialog Dialog matches 6 run function extensive_training:room/training_room/spawn_wave/endless
 execute if score #dialog Dialog matches 6 if score #training_room Selected matches 2 if entity @e[nbt={data:{entity:{namespace:"luigis_mansion",id:"speedy_spirit"}}},tag=same_room,tag=vanish,limit=1] run scoreboard players set #training_room Selected 3
@@ -53,7 +52,7 @@ execute if score #dialog Dialog matches 6 if score #training_room Selected match
 execute if score #dialog Dialog matches 7..49 run scoreboard players reset @a[tag=same_room,tag=!spectator] WarpTime
 execute if score #dialog Dialog matches 7..49 as @a[tag=same_room,tag=!spectator,tag=game_boy_horror_menu] run function luigis_mansion:selection_menu/game_boy_horror/exit
 execute if score #dialog Dialog matches 7..49 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/game_boy_horror
-execute if score #dialog Dialog matches 7 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 7 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 7 run scoreboard players reset @a[tag=same_room] DeathTime
 execute if score #dialog Dialog matches 7 run scoreboard players set @a[tag=same_room] Health 100
 execute if score #dialog Dialog matches 7 run tag @a[tag=same_room] remove death_animation

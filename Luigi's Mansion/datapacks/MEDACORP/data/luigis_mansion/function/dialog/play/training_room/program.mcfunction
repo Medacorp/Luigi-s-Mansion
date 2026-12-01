@@ -109,7 +109,6 @@ execute if score #dialog Dialog matches 112 if score #players Totals matches 2..
 execute if score #dialog Dialog matches 112 if entity @a[tag=same_room,tag=next_dialog_line,limit=1] as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.hey_hey_suu_tahmentahkeh_oydohroh neutral @s ~ ~ ~ 1
 
 execute if score #dialog Dialog matches 113 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
-execute if score #dialog Dialog matches 113 run function luigis_mansion:room/training_room/turn_lights/off
 execute if score #dialog Dialog matches 113 run scoreboard players set #training_room TrainingRoomScore 0
 execute if score #dialog Dialog matches 113 run function luigis_mansion:room/training_room/spawn_1_ghost
 
@@ -152,7 +151,8 @@ execute if score #dialog Dialog matches 123 run function luigis_mansion:room/tra
 execute if score #dialog Dialog matches 125..128 run scoreboard players reset @a[tag=same_room,tag=!spectator] WarpTime
 execute if score #dialog Dialog matches 125..128 as @a[tag=same_room,tag=!spectator,tag=game_boy_horror_menu] run function luigis_mansion:selection_menu/game_boy_horror/exit
 execute if score #dialog Dialog matches 125..128 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/idle
-execute if score #dialog Dialog matches 125 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.15",with:[{type:"translatable",translate:"luigis_mansion:dialog.training_room.15.colored",color:"green"}]}]}
+execute if score #dialog Dialog matches 125 if score #players Totals matches 1 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.15",with:[{type:"translatable",translate:"luigis_mansion:dialog.training_room.15.colored",color:"green"}]}]}
+execute if score #dialog Dialog matches 125 if score #players Totals matches 2.. run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.15.more",with:[{type:"translatable",translate:"luigis_mansion:dialog.training_room.15.colored",color:"green"}]}]}
 execute if score #dialog Dialog matches 125 as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.longlaugh neutral @s ~ ~ ~ 1
 
 execute if score #dialog Dialog matches 127 if entity @a[tag=next_dialog_line,limit=1] run stopsound @a[tag=same_room] neutral luigis_mansion:entity.e_gadd.talk.longlaugh
@@ -210,8 +210,9 @@ execute if score #dialog Dialog matches 139 if entity @a[tag=same_room,tag=next_
 
 execute if score #dialog Dialog matches 160 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
 execute if score #dialog Dialog matches 160..437 as @a[tag=same_room] run function luigis_mansion:other/music/set/training_results
-execute if score #dialog Dialog matches 160 run function luigis_mansion:room/training_room/turn_lights/on
-execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 0 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.23.0"}]}
+execute if score #dialog Dialog matches 160 run scoreboard players set #training_room Wave 0
+execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 0 if score #players Totals matches 1 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.23.0"}]}
+execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 0 if score #players Totals matches 2.. run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.23.0.more"}]}
 execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 0 as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.oui_suu_soy_soh_ooh neutral @s ~ ~ ~ 1
 execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 1 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"luigis_mansion:dialog.training_room.23.1"}]}
 execute if score #dialog Dialog matches 160 if score #training_room TrainingRoomScore matches 1 as @a[tag=same_room] at @s run playsound luigis_mansion:entity.e_gadd.talk.soy_soh_ooh_tahmentahkeh neutral @s ~ ~ ~ 1
@@ -313,7 +314,7 @@ execute if score #dialog Dialog matches 437 run tag @a[tag=looking_at_map,nbt={D
 execute if score #dialog Dialog matches 437 run scoreboard players set #dialog Dialog -1
 
 #Branch: Defeat
-execute if score #dialog Dialog matches 438 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 438 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 438.. as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/game_boy_horror
 execute if score #dialog Dialog matches 438 run scoreboard players set @a[tag=same_room] Health 100
 execute if score #dialog Dialog matches 438 run scoreboard players set @a[tag=same_room] Pull 0

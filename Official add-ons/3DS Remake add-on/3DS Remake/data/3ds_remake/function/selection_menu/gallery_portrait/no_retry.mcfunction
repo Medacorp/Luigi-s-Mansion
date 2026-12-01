@@ -1,0 +1,2 @@
+function 3ds_remake:selection_menu/gallery_portrait/end_portrait_battle with storage luigis_mansion:data current_state.luigis_mansion.current_data.portrait_battle.position
+function 3ds_remake:selection_menu/gallery_portrait/exit

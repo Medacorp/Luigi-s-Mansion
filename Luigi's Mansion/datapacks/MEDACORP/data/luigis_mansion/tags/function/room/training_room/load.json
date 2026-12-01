@@ -15,6 +15,17 @@
         "luigis_mansion:room/training_room/load/ghost_platform_12",
         "luigis_mansion:room/training_room/load/ghost_platform_13",
         "luigis_mansion:room/training_room/load/ghost_platform_14",
-        "luigis_mansion:room/training_room/load/underground_lab_door"
+        "luigis_mansion:room/training_room/load/lamp_1",
+        "luigis_mansion:room/training_room/load/lamp_2",
+        "luigis_mansion:room/training_room/load/underground_lab_door",
+        "luigis_mansion:room/training_room/load/valve_1",
+        "luigis_mansion:room/training_room/load/valve_2",
+        "luigis_mansion:room/training_room/load/valve_3",
+        "luigis_mansion:room/training_room/load/valve_4",
+        "luigis_mansion:room/training_room/load/valve_5",
+        "luigis_mansion:room/training_room/load/valve_6",
+        "luigis_mansion:room/training_room/load/valve_7",
+        "luigis_mansion:room/training_room/load/valve_8",
+        "luigis_mansion:room/training_room/load/valve_9"
     ]
 }

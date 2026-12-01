@@ -1,3 +1,4 @@
+execute if score #training_room Wave matches ..-1 run scoreboard players set #training_room Wave 0
 scoreboard players add #training_room Wave 1
 execute if score #training_room Wave matches 1 run function extensive_training:room/training_room/spawn_wave/speedrun/1
 execute if score #training_room Wave matches 2 run function extensive_training:room/training_room/spawn_wave/speedrun/2

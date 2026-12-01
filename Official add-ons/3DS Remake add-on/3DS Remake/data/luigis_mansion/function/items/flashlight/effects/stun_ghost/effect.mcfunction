@@ -8,4 +8,4 @@ scoreboard players set @s[scores={VulnerableTime=..0}] VulnerableTime 2
 execute if score #global_difficulty Selected matches 3 run scoreboard players set @s[scores={VulnerableTime=21..}] VulnerableTime 20
 scoreboard players operation @s StunTime = @s VulnerableTime
 scoreboard players reset #temp VulnerableTime
-tag @s add visible
+tag @s[tag=!dummy] add visible

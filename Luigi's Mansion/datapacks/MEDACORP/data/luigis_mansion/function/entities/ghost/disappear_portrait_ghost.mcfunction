@@ -2,6 +2,7 @@ scoreboard players set @s TargetTask 0
 scoreboard players set @s TargetTime 0
 data remove entity @s data.target
 data remove entity @s data.target_pos
+data remove entity @s data.previous_path
 data remove entity @s data.path
 data remove entity @s data.animation
 tag @s remove flee

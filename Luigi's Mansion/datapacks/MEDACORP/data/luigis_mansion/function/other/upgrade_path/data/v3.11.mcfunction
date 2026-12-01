@@ -1,0 +1,3 @@
+execute unless data storage luigis_mansion:data update_data.luigis_mansion{data_version:2} run function luigis_mansion:other/upgrade_path/data/v3.9
+data modify storage luigis_mansion:data update_data.luigis_mansion.data_version set value 3
+execute if data storage luigis_mansion:data update_data.luigis_mansion.mansion_data[{data_index:0}] run data modify storage luigis_mansion:data update_data.luigis_mansion.mansion_data[{data_index:0}].portrait_ghosts[{name:{namespace:"luigis_mansion",id:"floating_whirlindas"}}] merge value {male:{speed:10},female:{speed:10}}

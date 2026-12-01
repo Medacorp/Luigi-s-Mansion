@@ -2,12 +2,15 @@ function luigis_mansion:entities/ghost/get_target
 execute if entity @s[tag=hurt] run function luigis_mansion:entities/floating_whirlindas_male/ai/hurt
 execute if entity @s[tag=!hurt,scores={StunTime=0}] run function luigis_mansion:entities/floating_whirlindas_male/ai/not_hurt with entity @s data.mansion
 
-execute at @s[tag=leader,scores={StunTime=0}] facing entity @e[tag=partner,limit=1] feet rotated ~ 0 run teleport @s ^ ^ ^0.7
+data modify entity @s[tag=leader,scores={StunTime=0},tag=!vanish] Rotation set from entity @s data.dance_rotation
+execute at @s[tag=leader,scores={StunTime=0},tag=!vanish,tag=!keep_my_position] run teleport @s ^ ^ ^0.7
 execute at @s run function luigis_mansion:entities/ghost/ai
-data modify entity @s[tag=leader,scores={StunTime=0}] Rotation set from entity @s data.partner_direction
-execute at @s[tag=leader,scores={StunTime=0}] as @e[tag=partner,limit=1] positioned ^ ^ ^0.7 rotated as @s run teleport @s ~ ~ ~ ~ ~
-execute at @s[tag=leader,scores={StunTime=0}] run teleport @s ^ ^ ^-0.7
-data modify entity @s[tag=leader,scores={StunTime=0}] Rotation set from entity @s data.dance_rotation
+data modify entity @s[tag=leader,scores={StunTime=0},tag=!vanish] Rotation set from entity @s data.dance_rotation
+execute at @s[tag=leader,scores={StunTime=0},tag=!vanish,tag=!keep_my_position] run teleport @e[tag=partner,limit=1] ^ ^ ^0.7 ~-180 ~
+execute at @s[tag=leader,scores={StunTime=0},tag=!vanish,tag=!keep_my_position] run teleport @s ^ ^ ^-0.7 ~ ~
+execute at @s[tag=leader,scores={StunTime=0},tag=!vanish,tag=keep_my_position] run teleport @e[tag=partner,limit=1] ^ ^ ^1.4 ~-180 ~
+execute at @s[tag=leader,scores={StunTime=0},tag=!vanish,tag=keep_my_position] run teleport @s ^ ^ ^ ~ ~
+tag @s remove keep_my_position
 tag @e[tag=partner,limit=1] remove partner
 execute at @s[scores={VulnerableTime=1..}] run function luigis_mansion:entities/ghost/heart/show
 

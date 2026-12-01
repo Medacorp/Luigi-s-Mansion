@@ -9,7 +9,7 @@ execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] run tag @e[tag=
 execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] run tag @a[tag=same_room] remove grabbed
 #Go back to previous wave if failed
 execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] unless score #training_room ActionTime matches 1 run scoreboard players remove #training_room Wave 2
-execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] unless score #training_room ActionTime matches 1 if score #training_room Wave matches ..-1 run scoreboard players set #training_room Wave 0
+execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] unless score #training_room ActionTime matches 1 if score #training_room Wave matches 0 run scoreboard players set #training_room Wave -1
 execute if entity @e[tag=ghost,tag=same_room,tag=vanish,limit=1] unless score #training_room ActionTime matches 1 run scoreboard players set #training_room ActionTime 1
 execute if score #dialog Dialog matches 212.. if entity @a[tag=same_room,tag=next_dialog_line,limit=1] run scoreboard players add #dialog Dialog 1
 execute if score #dialog Dialog matches 10..211 run scoreboard players add #dialog Dialog 1
@@ -64,7 +64,6 @@ execute if score #dialog Dialog matches 4 run scoreboard players reset #temp4 Ti
 execute if score #dialog Dialog matches 4 run scoreboard players reset #temp5 Time
 execute if score #dialog Dialog matches 4 run scoreboard players reset #temp6 Time
 
-execute if score #dialog Dialog matches 5 run function luigis_mansion:room/training_room/turn_lights/off
 execute if score #dialog Dialog matches 5 run scoreboard players set #training_room TrainingRoomScore 0
 execute if score #dialog Dialog matches 5 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/none
 
@@ -75,7 +74,7 @@ execute if score #dialog Dialog matches 6 if entity @e[tag=ghost,tag=same_room,l
 execute if score #dialog Dialog matches 7..49 run scoreboard players reset @a[tag=same_room,tag=!spectator] WarpTime
 execute if score #dialog Dialog matches 7..49 as @a[tag=same_room,tag=!spectator,tag=game_boy_horror_menu] run function luigis_mansion:selection_menu/game_boy_horror/exit
 execute if score #dialog Dialog matches 7..49 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/idle
-execute if score #dialog Dialog matches 7 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 7 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 7..49 as @a[tag=same_room] run function luigis_mansion:other/music/set/training_end
 execute if score #dialog Dialog matches 7 if score #players Totals matches 1 run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"extensive_training:dialog.speedrun.4"}]}
 execute if score #dialog Dialog matches 7 if score #players Totals matches 2.. run tellraw @a[tag=same_room] {type:"translatable",translate:"chat.type.text",with:[{type:"translatable",translate:"luigis_mansion:entity.e_gadd",color:"green"},{type:"translatable",translate:"extensive_training:dialog.speedrun.4.more"}]}
@@ -143,7 +142,7 @@ execute if score #dialog Dialog matches 210 run scoreboard players set #dialog D
 #Branch: Defeat
 execute if score #dialog Dialog matches 211.. run scoreboard players reset @a[tag=same_room,tag=!spectator] WarpTime
 execute if score #dialog Dialog matches 211.. as @a[tag=same_room,tag=!spectator,tag=game_boy_horror_menu] run function luigis_mansion:selection_menu/game_boy_horror/exit
-execute if score #dialog Dialog matches 211 run function luigis_mansion:room/training_room/turn_lights/on
+execute if score #dialog Dialog matches 211 run scoreboard players set #training_room Wave 0
 execute if score #dialog Dialog matches 211..213 as @e[tag=luigi,tag=same_room] run function luigis_mansion:entities/luigi/animation/set/game_boy_horror
 execute if score #dialog Dialog matches 211 run scoreboard players reset @a[tag=same_room] DeathTime
 execute if score #dialog Dialog matches 211 run scoreboard players set @a[tag=same_room] Health 100

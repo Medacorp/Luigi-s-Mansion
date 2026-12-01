@@ -96,11 +96,13 @@ entity:{
                 id:"...", //Optional, this path is unable to get selected using "set_random_path" if there is a path in use with this in the disable_ids list. Not used for function reference.
                 disable_ids:["..."], //Optional, used to disable path selection for other entities using "set_random_path".
                 loop:1b, //Whether this path loops or not. If not, the entity stops at the end of the path. Default = 0b.
+                path:X, //Used by the Floating Whirlindas, this is checked the select the next corresponding path.
+                pose:1b, //Used by the Floating Whirlindas, if they should strike a pose at the end of this path. Default = 1b.
                 force_move:1b, //If set, the entity will move forward, even into invalid positions such as walls. Otherwise if path is obstructed the entity moves to the next step. Default = 0b.
                 steps:[ //Individual path steps to go to.
                     {
                         instant:1b, //If the entity warps to this step position, rather than progressing towards it. Default = 0b.
-                        wait:X, //The amount of ticks to stay in place when reaching the position. Default = 0.
+                        wait:X, //The amount of ticks to stay in place when reaching the position. In case of the Floating Whirlindas, the partner will spin around the leader as they wait this timer out. Default = 0.
                         position:[X,Y,Z] //The XYZ coodinates to go to.
                     }
                 ]
