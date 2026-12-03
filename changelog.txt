@@ -1,28 +1,45 @@
 ???:
 * Added valves to the training room
+* Added fake wall search and scan result
+* Added scan result indicating a Boo is hiding in the scanned furniture
 * Added some missing Luigi sounds
 * Added remaining Poltergust sounds
 * Added Sir Weston's ice sounds
 * Added immediate return to title menu if all online players have fainted
 * Added (3DS Remake) missing training room messages upon not catching first 2 ghosts
+* Added (3DS Remake) missing scan result changes compared to GCN
+* Added (3DS Remake) Biff Atlas' damage dealing with the weight, damage which doesn't exist in the GCN original
 * Changed text to color words like the original
 * Changed some dialog lines slightly
-* Changed Floating Whirlindas, they should now behave more accurately to the original game
+* Changed Floating Whirlindas, they should now behave much more accurately to the original
 ** They move around faster
 ** The path is now much more accurate
 ** The dance animation now cycles between one hand raised and no hand raised
 ** Striking a pose is now at the same locations as the original, with the same chances of being a bow or a raise
 ** The vulnerable condition no longer contains looking away
 ** If they once vanished, they do their spinning behavior, which was missing entirely
+* Changed hidden Boos to also get spawned in dark rooms; they can only be scanned by the Game Boy Horror
 * Changed training room lamps to furniture, like the boneyard and graveyard lamps; lights in the training room are now off in non-0 waves rather than manually setting them off
 * Changed (3DS Remake) gold dummy ghosts to behave like they do in the original game
 * Fixed plural string of 0 ghosts in training room didn't trigger
+* Fixed bats didn't have purple inside on wings and ears, regardless of color
 * Fixed subtitles for Floating Whirlindas were gramatically inaccurate
+* Fixed washroom and courtyard Toads has a scan result, when they shouldn't have
+* Fixed tea room lamp couldn't manually be interacted with
+* Fixed frozen unicorn statues has wrong scan message
 * Fixed (3DS Remake) training room design was unchanged
 * Fixed (3DS Remake) string of 0 ghosts in training room was incorrect; it's actually unchanged from GCN
+* Fixed (3DS Remake) master bedroom 4th wall portrait images weren't swapped
+* Fixed (3DS Remake) ceiling ghosts outside of their attack cycle now use the laugh animation, like in the remake
 * Fixed (3DS Remake) 2 Boo caught messages didn't trigger
+* Fixed (3DS Remake) breaker switch required interacting; this is the only approach furniture that doesn't
+* Fixed (3DS Remake) table mounted clocks didn't shake from poltergust before activation
 * Fixed (3DS Remake) Gooigi couldn't actually revive
 * Fixed (3DS Remake) death during portrait battles wasn't handled correctly
+* Removed ball room 4th wall chairs interactions
+* Removed tea room table interactions, except for scanning
+* Removed billiards room billiard table poltergust interaction
+* Removed ceramics studio chair poltergust interaction
 
 v3.10:
 * Added ambient sounds for dripping water, unlike flame particles, these play regardless of being an elemental source

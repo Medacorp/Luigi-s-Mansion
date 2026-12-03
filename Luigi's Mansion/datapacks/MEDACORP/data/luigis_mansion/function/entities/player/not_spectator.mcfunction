@@ -7,6 +7,7 @@ tag @s remove had_prevent_item_lock
 execute if entity @s[tag=!in_dialog,tag=!was_in_dialog] run function #luigis_mansion:items/reset_disabled
 tag @s[tag=!in_dialog,tag=!was_in_dialog] remove disable_items
 execute if entity @s[tag=using_selection_menu] run function luigis_mansion:selection_menu/tick
+execute if entity @s[tag=scanned_hidden_boo] run function luigis_mansion:selection_menu/game_boy_horror/scan_furniture/hidden_boo
 attribute @s[tag=flipped_gravity,tag=!separated_camera] minecraft:gravity base set -0.08
 attribute @s[tag=!flipped_gravity,tag=!separated_camera] minecraft:gravity base set 0.08
 

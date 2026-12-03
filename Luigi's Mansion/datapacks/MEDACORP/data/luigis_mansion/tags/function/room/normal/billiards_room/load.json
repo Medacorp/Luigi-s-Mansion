@@ -1,11 +1,11 @@
 {
     "values": [
         "luigis_mansion:room/normal/billiards_room/load/set_loaded",
-        "luigis_mansion:room/normal/billiards_room/load/lights",
         "luigis_mansion:room/normal/billiards_room/load/cobweb_1",
         "luigis_mansion:room/normal/billiards_room/load/cobweb_2",
         "luigis_mansion:room/normal/billiards_room/load/fan",
         "luigis_mansion:room/normal/billiards_room/load/hallway_5_door",
+        "luigis_mansion:room/normal/billiards_room/load/hidden_boos",
         "luigis_mansion:room/normal/billiards_room/load/horses_portrait_1",
         "luigis_mansion:room/normal/billiards_room/load/horses_portrait_2",
         "luigis_mansion:room/normal/billiards_room/load/horses_portrait_3",

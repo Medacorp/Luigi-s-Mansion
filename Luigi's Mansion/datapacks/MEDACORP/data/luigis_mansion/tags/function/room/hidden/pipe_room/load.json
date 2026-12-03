@@ -1,7 +1,6 @@
 {
     "values": [
         "luigis_mansion:room/hidden/pipe_room/load/set_loaded",
-        "luigis_mansion:room/hidden/pipe_room/load/lights",
         "luigis_mansion:room/hidden/pipe_room/load/crate_mounted_gas_powered_lantern",
         "luigis_mansion:room/hidden/pipe_room/load/dripping_water_1",
         "luigis_mansion:room/hidden/pipe_room/load/dripping_water_2",
@@ -20,6 +19,7 @@
         "luigis_mansion:room/hidden/pipe_room/load/dripping_water_15",
         "luigis_mansion:room/hidden/pipe_room/load/dripping_water_16",
         "luigis_mansion:room/hidden/pipe_room/load/hallway_21_door",
+        "luigis_mansion:room/hidden/pipe_room/load/hidden_boos",
         "luigis_mansion:room/hidden/pipe_room/load/frozen_oil_drum",
         "luigis_mansion:room/hidden/pipe_room/load/metal_bucket",
         "luigis_mansion:room/hidden/pipe_room/load/room_clear_chest",

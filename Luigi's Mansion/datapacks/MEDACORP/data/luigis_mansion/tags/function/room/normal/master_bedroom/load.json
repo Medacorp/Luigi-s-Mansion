@@ -1,7 +1,6 @@
 {
     "values": [
         "luigis_mansion:room/normal/master_bedroom/load/set_loaded",
-        "luigis_mansion:room/normal/master_bedroom/load/lights",
         "luigis_mansion:room/normal/master_bedroom/load/bouquet_portrait_1",
         "luigis_mansion:room/normal/master_bedroom/load/bouquet_portrait_2",
         "luigis_mansion:room/normal/master_bedroom/load/cloth",
@@ -14,6 +13,7 @@
         "luigis_mansion:room/normal/master_bedroom/load/fern_portrait_1",
         "luigis_mansion:room/normal/master_bedroom/load/fern_portrait_2",
         "luigis_mansion:room/normal/master_bedroom/load/hallway_2_door",
+        "luigis_mansion:room/normal/master_bedroom/load/hidden_boos",
         "luigis_mansion:room/normal/master_bedroom/load/master_dresser",
         "luigis_mansion:room/normal/master_bedroom/load/nightstand",
         "luigis_mansion:room/normal/master_bedroom/load/room_clear_chest",

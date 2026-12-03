@@ -1,1 +1,1 @@
-execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.rooms.study{cleared:1b} if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b} run function 3ds_remake:room/hidden/study/turn_on_lights
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b,rooms:{study:{cleared:1b}}} run function #3ds_remake:room/hidden/study/turn_lights/on

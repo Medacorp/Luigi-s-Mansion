@@ -1,1 +1,0 @@
-execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.rooms.boneyard{cleared:1b} if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b} run function luigis_mansion:room/normal/boneyard/turn_on_lights

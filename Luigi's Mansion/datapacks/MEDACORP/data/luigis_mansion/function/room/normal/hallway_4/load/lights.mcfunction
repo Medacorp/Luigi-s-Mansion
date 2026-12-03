@@ -1,1 +1,0 @@
-execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.rooms.hallway_4{cleared:1b} if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b} run function luigis_mansion:room/normal/hallway_4/turn_on_lights

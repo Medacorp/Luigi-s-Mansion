@@ -1,7 +1,6 @@
 {
     "values": [
         "3ds_remake:room/hidden/master_bedroom/load/set_loaded",
-        "3ds_remake:room/hidden/master_bedroom/load/lights",
         "3ds_remake:room/hidden/master_bedroom/load/bouquet_portrait_1",
         "3ds_remake:room/hidden/master_bedroom/load/bouquet_portrait_2",
         "3ds_remake:room/hidden/master_bedroom/load/cloth",
@@ -14,6 +13,7 @@
         "3ds_remake:room/hidden/master_bedroom/load/fern_portrait_1",
         "3ds_remake:room/hidden/master_bedroom/load/fern_portrait_2",
         "3ds_remake:room/hidden/master_bedroom/load/hallway_2_door",
+        "3ds_remake:room/hidden/master_bedroom/load/hidden_boos",
         "3ds_remake:room/hidden/master_bedroom/load/master_dresser",
         "3ds_remake:room/hidden/master_bedroom/load/nightstand",
         "3ds_remake:room/hidden/master_bedroom/load/room_clear_chest",

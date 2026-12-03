@@ -1,1 +1,1 @@
-execute if entity @s[x=655.5,y=120,z=13.5,distance=..0.7] run function luigis_mansion:selection_menu/game_boy_horror/scan/dialog {namespace:"luigis_mansion",id:"scan/scanner/thats_interior_decorating"}
+execute if entity @s[x=655.5,y=120,z=13.5,distance=..0.7] run function luigis_mansion:selection_menu/game_boy_horror/scan/dialog {namespace:"3ds_remake",id:"scan/scanner/thats_stylish"}

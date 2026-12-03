@@ -5,10 +5,10 @@ scoreboard players set @s FurnitureSpins 0
 tag @s add open
 tag @s[tag=light_on_search] add lit
 execute if data entity @s data.loot_chance run function luigis_mansion:entities/furniture/loot_chance with entity @s data.loot_chance
-execute at @s unless entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,limit=1] at @s rotated ~ 0 unless entity @s[nbt={data:{loot:{}}}] if entity @s[tag=!no_dust] run function luigis_mansion:entities/furniture/spawn/dust
-execute at @s unless entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,limit=1] at @s rotated ~ 0 if entity @s[nbt={data:{loot:{}}}] run function luigis_mansion:entities/furniture/spawn/contents
+execute at @s unless entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,tag=!dark_room,limit=1] at @s rotated ~ 0 unless entity @s[nbt={data:{loot:{}}}] if entity @s[tag=!no_dust] run function luigis_mansion:entities/furniture/spawn/dust
+execute at @s unless entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,tag=!dark_room,limit=1] at @s rotated ~ 0 if entity @s[nbt={data:{loot:{}}}] run function luigis_mansion:entities/furniture/spawn/contents
 execute if data entity @s data.search_command run function luigis_mansion:entities/furniture/search_command with entity @s data
-execute at @s if entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,limit=1] at @s[tag=!cloth_on_top] rotated ~ 0 run function luigis_mansion:entities/furniture/spawn/boo
+execute at @s if entity @e[distance=..0.1,tag=hidden_boo,tag=caught_by_boo_radar,tag=!dark_room,limit=1] at @s[tag=!cloth_on_top] rotated ~ 0 run function luigis_mansion:entities/furniture/spawn/boo
 execute at @s if entity @e[distance=..0.1,tag=ghost,tag=hiding_in_furniture,limit=1] at @s rotated ~ 0 run function luigis_mansion:entities/furniture/spawn/ghost
 scoreboard players reset @s SearcherID
 scoreboard players reset @s ShakerID

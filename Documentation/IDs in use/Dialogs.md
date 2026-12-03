@@ -212,7 +212,7 @@ luigis_mansion:scan/scanner/looks_pricey               | Yes         | Field sca
 luigis_mansion:scan/scanner/looks_too_ordinary         | Yes         | Field scanning_player                           | TOO ordinary                                | 
 luigis_mansion:scan/scanner/lovely_crystal_ball        | Yes         | Field scanning_player                           | Lovely crystal ball                         | 
 luigis_mansion:scan/scanner/made_in_japan              | Yes         | Field scanning_player                           | Something is written here? Japan            | 
-luigis_mansion:scan/scanner/mario_can_lift_this        | Yes         | Field scanning_player                           | Mario can lift this                         | 
+luigis_mansion:scan/scanner/mario_can_lift_this        | Yes         | Field scanning_player                           | My brother can lift this                    | 
 luigis_mansion:scan/scanner/never_could_play_piano     | Yes         | Field scanning_player                           | Can't play piano                            | 
 luigis_mansion:scan/scanner/never_pass_the_white_glove | Yes         | Field scanning_player                           | Not passing white-glove test                | 
 luigis_mansion:scan/scanner/nice_and_clean_i_like_it   | Yes         | Field scanning_player                           | Nice and clean                              | 
@@ -261,6 +261,7 @@ luigis_mansion:scan/scanner/who_is_this_supposed_to_be | Yes         | Field sca
 luigis_mansion:scan/scanner/why_only_this_ones_frozen  | Yes         | Field scanning_player                           | Why only this one frozen?                   | 
 luigis_mansion:scan/scanner/won_championship_for_this  | Yes         | Field scanning_player                           | Win a championship for this?                | 
 luigis_mansion:scan/scanner/wonder_how_old_this_is     | Yes         | Field scanning_player                           | How old is this?                            | 
+luigis_mansion:scan/scanner/wonder_why_this_is_frozen  | Yes         | Field scanning_player                           | Wonder why this one is frozen...            | 
 luigis_mansion:scan/scanner/would_fetch_pretty_penny   | Yes         | Field scanning_player                           | Pretty penny                                | 
 luigis_mansion:score_results                           | Yes         |                                                 | Ghost and money totals                      | (Save progress (choice) + Warp to Underground Lab + luigis_mansion:underground_lab)/(Saves high score + trigger the ending dialog)
 luigis_mansion:score_results/display_total_score       | No          |                                                 | Score result step                           | Dislays the total score, not resetting the counter
@@ -330,12 +331,17 @@ luigis_mansion:water_element_medal                     | Yes         |          
 3ds_remake:scan/scanner/blueprint                      | Yes         | Field scanning_player                           | Some kind of blueprint?                     | 
 3ds_remake:scan/scanner/calculations                   | Yes         | Field scanning_player                           | Lots of complicated calculations            | 
 3ds_remake:scan/scanner/carefully_balanced             | Yes         | Field scanning_player                           | Very carefully balanced                     | 
-3ds_remake:scan/scanner/generator                      | Yes         | Field scanning_player                           | A generator he build himself?               | 
+3ds_remake:scan/scanner/generator                      | Yes         | Field scanning_player                           | A generator he built himself?               | 
 3ds_remake:scan/scanner/huge_monitor                   | Yes         | Field scanning_player                           | A huge monitor for what?                    | 
 3ds_remake:scan/scanner/mysterious_door                | Yes         | Field scanning_player                           | This door looks mysterious                  | 
+3ds_remake:scan/scanner/never_seen_this_plant          | Yes         | Field scanning_player                           | I wonder what fruit this bears              | 
 3ds_remake:scan/scanner/painting_inspiration           | Yes         | Field scanning_player                           | Inspires me to paint                        | 
+3ds_remake:scan/scanner/poster_sticking_out            | Yes         | Field scanning_player                           | That poster is sticking out                 | 
 3ds_remake:scan/scanner/research_papers                | Yes         | Field scanning_player                           | Heavy eyes just from reading the covers     | 
 3ds_remake:scan/scanner/shouldnt_touch                 | Yes         | Field scanning_player                           | I probably shouldn't touch                  | 
+3ds_remake:scan/scanner/thats_stylish                  | Yes         | Field scanning_player                           | THAT is what I call stylish                 | 
+3ds_remake:scan/scanner/unicorn_statue                 | Yes         | Field scanning_player                           | The horn looks very cool                    | 
+3ds_remake:scan/scanner/why_only_this_frozen           | Yes         | Field scanning_player                           | Why is only this frozen?                    | 
 3ds_remake:score_results/convert_time                  | No          |                                                 | Score result step                           | Converts a single int into several to depict the time value correctly
 3ds_remake:score_results/create_area_scores            | No          |                                                 | Score result step                           | Crates new entries in area high scores until the current area is reached
 3ds_remake:score_results/get_data/hidden               | No          |                                                 | Score result step                           | Gets the values for the 3DS hidden mansion

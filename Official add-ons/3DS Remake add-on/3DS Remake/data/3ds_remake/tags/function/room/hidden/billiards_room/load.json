@@ -1,11 +1,11 @@
 {
     "values": [
         "3ds_remake:room/hidden/billiards_room/load/set_loaded",
-        "3ds_remake:room/hidden/billiards_room/load/lights",
         "3ds_remake:room/hidden/billiards_room/load/cobweb_1",
         "3ds_remake:room/hidden/billiards_room/load/cobweb_2",
         "3ds_remake:room/hidden/billiards_room/load/fan",
         "3ds_remake:room/hidden/billiards_room/load/hallway_5_door",
+        "3ds_remake:room/hidden/billiards_room/load/hidden_boos",
         "3ds_remake:room/hidden/billiards_room/load/horses_portrait_1",
         "3ds_remake:room/hidden/billiards_room/load/horses_portrait_2",
         "3ds_remake:room/hidden/billiards_room/load/horses_portrait_3",

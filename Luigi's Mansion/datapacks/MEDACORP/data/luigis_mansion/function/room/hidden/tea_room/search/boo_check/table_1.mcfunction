@@ -1,2 +1,0 @@
-execute unless entity @e[x=643.5,y=20,z=54.5,distance=..0.7,tag=hidden_boo,tag=caught_by_boo_radar] run function luigis_mansion:room/hidden/tea_room/search/table_1
-execute unless entity @e[tag=tea_room_tablesheet_1,limit=1] run tag @e[x=643.5,y=20,z=54.5,distance=..0.7,tag=hidden_boo,tag=caught_by_boo_radar] add spawn

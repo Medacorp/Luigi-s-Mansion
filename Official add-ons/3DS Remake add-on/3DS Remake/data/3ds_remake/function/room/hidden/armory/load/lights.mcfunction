@@ -1,1 +1,1 @@
-execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.rooms.armory{cleared:1b} if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b} run function 3ds_remake:room/hidden/armory/turn_on_lights
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:0b,rooms:{armory:{cleared:1b}}} run function #3ds_remake:room/hidden/armory/turn_lights/on

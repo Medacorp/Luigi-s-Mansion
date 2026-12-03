@@ -1,7 +1,6 @@
 {
     "values": [
         "luigis_mansion:room/normal/hallway_4/load/set_loaded",
-        "luigis_mansion:room/normal/hallway_4/load/lights",
         "luigis_mansion:room/normal/hallway_4/load/ball_room_door",
         "luigis_mansion:room/normal/hallway_4/load/dining_room_door",
         "luigis_mansion:room/normal/hallway_4/load/projection_room_blackout_fake_door",

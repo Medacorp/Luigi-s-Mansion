@@ -1,0 +1,1 @@
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{rooms:{guest_room:{cleared:1b}},boos:[{}],obtained_items:{boo_radar:1b}} run function 3ds_remake:room/hidden/guest_room/load_boos

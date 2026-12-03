@@ -1,0 +1,1 @@
+execute if entity @s[x=674.0,y=120.0,z=-21.0,dx=2,dy=0,dz=0] run function luigis_mansion:selection_menu/game_boy_horror/scan/dialog {namespace:"3ds_remake",id:"scan/scanner/thats_stylish"}

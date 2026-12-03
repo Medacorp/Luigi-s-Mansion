@@ -2,6 +2,7 @@
     "values": [
         "luigis_mansion:room/normal/anteroom/load/set_loaded",
         "luigis_mansion:room/normal/anteroom/load/lights",
+        "luigis_mansion:room/normal/anteroom/load/hidden_boos",
         "luigis_mansion:room/normal/anteroom/load/nightstand_mounted_blue_flower_pot_1",
         "luigis_mansion:room/normal/anteroom/load/nightstand_mounted_blue_flower_pot_2",
         "luigis_mansion:room/normal/anteroom/load/nightstand_mounted_blue_flower_pot_3",

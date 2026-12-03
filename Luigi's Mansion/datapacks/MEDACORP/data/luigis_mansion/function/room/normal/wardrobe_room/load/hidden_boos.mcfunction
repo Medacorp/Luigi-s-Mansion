@@ -1,0 +1,1 @@
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{boos:[{}],obtained_items:{boo_radar:1b}} run function luigis_mansion:room/normal/wardrobe_room/load_boos
