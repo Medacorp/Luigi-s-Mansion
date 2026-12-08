@@ -1,1 +1,0 @@
-setblock 682 20 69 minecraft:air

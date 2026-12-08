@@ -9058,6 +9058,33 @@
         ],
         "subtitle": "luigis_mansion:subtitles.entity.yellow_bat.attack"
     },
+    "furniture.armor.drop_mace": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/armor/drop_mace",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
+    "furniture.armor.mace": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/armor/mace",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
+    "furniture.armor.spear": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/armor/spear",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
     "furniture.ball_floor.spin": {
         "sounds": [
             {

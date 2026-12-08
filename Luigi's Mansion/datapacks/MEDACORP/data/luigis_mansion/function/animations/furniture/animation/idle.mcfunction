@@ -1,0 +1,1 @@
+scoreboard players set @s[scores={AnimationProgress=1..}] AnimationProgress 0

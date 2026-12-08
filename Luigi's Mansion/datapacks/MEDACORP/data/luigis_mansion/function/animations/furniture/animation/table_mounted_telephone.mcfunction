@@ -23,4 +23,4 @@ execute if entity @s[scores={AnimationProgress=33..34}] store result entity @s i
 execute if entity @s[scores={AnimationProgress=35}] store result entity @s item.components."minecraft:custom_model_data".floats[0] float 1 run scoreboard players set @s AnimationModelModifier 1
 execute if entity @s[scores={AnimationProgress=36}] store result entity @s item.components."minecraft:custom_model_data".floats[0] float 1 run scoreboard players set @s AnimationModelModifier 0
 scoreboard players set @s[scores={AnimationProgress=40}] AnimationProgress 0
-execute if entity @s[scores={AnimationProgress=1}] run playsound luigis_mansion:furniture.telephone.ring block @a[scores={Room=56,RoomNoise=0}] ~ ~ ~ 2
+execute if entity @s[scores={AnimationProgress=1}] run playsound luigis_mansion:furniture.telephone.ring block @a[tag=same_room] ~ ~ ~ 2

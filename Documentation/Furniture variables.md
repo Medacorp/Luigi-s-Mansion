@@ -40,7 +40,7 @@ furniture:{
     
     //search result
     no_dust:1b, //When set stop dust from popping out if the furniture is empty. Default = 0b.
-    loot:{ //Loot to spawn. Do note that no dust will spawn if loot is attempted to be spawned, but the spawning is aborted (so make sure to check if it can spawn before applying the data). Default = none.
+    loot:{ //Loot to spawn. Default = none.
         //See loot documentation for other variables.
     },
     loot_chance: { //The furniture loot chance ID to use. See IDs in use for valid IDs.
@@ -49,8 +49,8 @@ furniture:{
     },
     search_command:"...", //Command to trigger on search. Runs as the furniture at the searcher (who's tagged "searcher"). Default = none.
     can_hide_boo:1b, //If this furniture is randomly selected by boos to hide in. Default = 0b.
-    scan_result: //Result from GBH scan. Has several formats and behaviors. Any value provided prevents GBH scan from passing through, but has no result.
-        * { //Dialog as a result from GBH scan. Gooigi scan always results in the "3ds_remake:scan/scanner/gooigi" dialog if the ID starts with "scan/scanner/".
+    scan_result: //Result from GBH scan. Has several formats and behaviors. Any value provided prevents GBH scan from passing through.
+        * { //Dialog as a result from GBH scan. Gooigi scan always results in the "3ds_remake:scan/gooigi" dialog if the ID starts with "scan/scanner/".
             namespace:"luigis_mansion", //Namespace of the dialog
             id:"scan/scanner/1" //ID of the dialog
         },
@@ -101,7 +101,6 @@ furniture:{
         wind:Xb, //Whether this curtain flows in wind. Default = 0b.
         open:X //The width this curtain must get before it rolls open and stays open, where 1 block = 10. The minimum width of a curtain is 15. If not set can always be closed.
     },
-    no_spawn_sound:1b, //Whether the unsearched room clear chest's spawn sound/cutscene is disabled, searched room clear chests always have it disabled, regardless of this value. Valid for room clear chests only. Can be set to 2b to disable the cutscene only. Default = 0b.
     hitbox:{ //The size of the hitbox, only applies to and required for cloths, curtains, posters and scan areas.
         type:"standing", //How the hitbox is aligned to the spawn position, "standing" is bottom aligned, "hanging" is top aligned. Default = centered. Cloth and curtains are always hanging.
         radius:X, //Scan area only. A ball hitbox, value is the radius in tenths of a block.
@@ -140,7 +139,7 @@ furniture:{
         burning:"extinguish_kitchen_door", //Only if the door is burning, the save data field to write on extinguish. If it's already written, the door won't burn. Default = none.
         key:"parlor", //What key this door needs. Default = none.
         key_model: {}, //The item components for the key to use. Value merges with default. Default = {"minecraft:item_model":"luigis_mansion:key","minecraft:custom_model_data":{strings:["default"]}}.
-        go_through_command:"<command>", //A command this door needs to run at the moment of warping the player as the player. Used by the front door and some special cases. Default = none.
+        go_through_command:"<command>", //A command this door needs to run at the moment of warping the player as the player. If door is uninteractable (blocked:5b), trying to open it runs this immedietly. Default = none.
         other_end:{ //Coordinates of the door on the other side to trigger opening animation for; does not affect warping. Default = none.
             dimension:"luigis_mansion:normal", //The dimension of the other door. Default = the dimension of this door.
             x:X, //The integer/double X coordinate
@@ -148,7 +147,7 @@ furniture:{
             z:X //The integer/double Z coordinate
         }
     },
-    plaque_text:{ //The text this plaque will display. Default = ""
+    plaque_text:{ //The text this plaque will display. Default = "".
         //Text component
     },
     room:X, //Room number that this furniture is in. Default = room number of whoever is @s on function call, if absent = 0.

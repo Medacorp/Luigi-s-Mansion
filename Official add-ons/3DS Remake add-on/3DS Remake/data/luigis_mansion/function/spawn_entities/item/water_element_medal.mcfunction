@@ -6,5 +6,5 @@ scoreboard players set @e[tag=this_entity,limit=1] EntityYOffset 14
 execute if entity @e[tag=this_entity,limit=1] unless data storage luigis_mansion:data entity{silent:1b} run playsound luigis_mansion:item.element_medal.spawn player @a[tag=same_room] ~ ~ ~ 1
 execute unless entity @e[tag=this_entity,limit=1] if score #debug_messages Selected matches 1.. run tellraw @a {type:"translatable",translate:"luigis_mansion:message.debug.format",with:[{type:"translatable",translate:"luigis_mansion:message.debug",color:"gold"},{type:"translatable",translate:"luigis_mansion:message.debug.loot_spawn_fail.element_medal",color:"red"}]}
 execute if entity @e[tag=this_entity,limit=1] run function luigis_mansion:spawn_entities/setup/default
+execute if entity @e[tag=this_entity,limit=1] run data remove storage luigis_mansion:data entity
 tag @e[tag=this_entity,limit=1] remove this_entity
-data remove storage luigis_mansion:data entity

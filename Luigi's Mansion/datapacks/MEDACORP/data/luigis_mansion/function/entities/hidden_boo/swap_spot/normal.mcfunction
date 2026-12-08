@@ -25,7 +25,6 @@ execute if entity @s[scores={Room=56}] run function luigis_mansion:entities/hidd
 execute if entity @s[scores={Room=57}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/breaker_room
 execute if entity @s[scores={Room=58}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/cellar
 execute if entity @s[scores={Room=62}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/clockwork_room
-execute if entity @s[scores={Room=64}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/armory
 execute if entity @s[scores={Room=68}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/cold_storage
 execute if entity @s[scores={Room=69}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/sitting_room
 execute if entity @s[scores={Room=70}] run function luigis_mansion:entities/hidden_boo/swap_spot/normal/guest_room

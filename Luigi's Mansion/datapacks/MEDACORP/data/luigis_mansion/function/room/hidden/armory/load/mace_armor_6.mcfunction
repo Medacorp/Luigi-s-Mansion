@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:64,sound:{namespace:"luigis_mansion",id:"metal"},searchable:["interact"],shake_animation:["interact","vacuum"],scan_result:{namespace:"luigis_mansion",id:"scan/scanner/look_tough_wearing_this"}}
+execute positioned 761.0 29 -40.75 rotated -165 0 run function luigis_mansion:spawn_furniture/armor/mace_dropping/left_handed

@@ -6,7 +6,6 @@
         "luigis_mansion:room/normal/billiards_room/reset/chair_2",
         "luigis_mansion:room/normal/billiards_room/reset/chair_3",
         "luigis_mansion:room/normal/billiards_room/reset/chess_table",
-        "luigis_mansion:room/normal/billiards_room/reset/darting_board",
-        "luigis_mansion:room/normal/billiards_room/reset/room_clear_chest"
+        "luigis_mansion:room/normal/billiards_room/reset/darting_board"
     ]
 }

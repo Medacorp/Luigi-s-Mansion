@@ -9,12 +9,21 @@
         "luigis_mansion:room/normal/armory/load/crates_4",
         "luigis_mansion:room/normal/armory/load/hallway_19_door",
         "luigis_mansion:room/normal/armory/load/hidden_boos",
+        "luigis_mansion:room/normal/armory/load/mace_armor_1",
+        "luigis_mansion:room/normal/armory/load/mace_armor_2",
+        "luigis_mansion:room/normal/armory/load/mace_armor_3",
+        "luigis_mansion:room/normal/armory/load/mace_armor_4",
+        "luigis_mansion:room/normal/armory/load/mace_armor_5",
+        "luigis_mansion:room/normal/armory/load/mace_armor_6",
         "luigis_mansion:room/normal/armory/load/metal_chest_1",
         "luigis_mansion:room/normal/armory/load/metal_chest_2",
         "luigis_mansion:room/normal/armory/load/metal_chest_3",
         "luigis_mansion:room/normal/armory/load/metal_chest_4",
         "luigis_mansion:room/normal/armory/load/metal_chest_5",
         "luigis_mansion:room/normal/armory/load/poster",
-        "luigis_mansion:room/normal/armory/load/room_clear_chest"
+        "luigis_mansion:room/normal/armory/load/room_clear_chest",
+        "luigis_mansion:room/normal/armory/load/spear_armor_1",
+        "luigis_mansion:room/normal/armory/load/spear_armor_2",
+        "luigis_mansion:room/normal/armory/load/spear_armor_3"
     ]
 }

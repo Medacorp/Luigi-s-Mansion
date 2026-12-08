@@ -1,0 +1,7 @@
+data modify storage luigis_mansion:data furniture set value {room:5,searchable:["interact"],shake_animation:["interact"],no_dust:1b,must_face:1b,cannot_search_when_open:1b,use_medium_shake:1b,sound:{namespace:"luigis_mansion",id:"chest"},tags:["appear_on_catching_grimmly"]}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{obtained_keys:["breaker_room"]} run data modify storage luigis_mansion:data furniture.loot set value {contents:[{name:{namespace:"luigis_mansion",id:"item/key {door:'breaker_room'}"},variables:{rotation:[0.0f,0.0f]}}]}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["wardrobe_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "wardrobe_room_room_clear_chest"
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["wardrobe_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.technical_data{caught_grimmly:1b} run data modify storage luigis_mansion:data furniture.tags append value "always_present"
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:1b} positioned 682 20 -54 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/small_blue
+data remove storage luigis_mansion:data furniture

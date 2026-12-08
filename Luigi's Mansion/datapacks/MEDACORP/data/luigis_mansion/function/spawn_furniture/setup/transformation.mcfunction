@@ -16,9 +16,9 @@ execute as @e[tag=this_entity,limit=1] run data modify entity @s data.default_tr
 #execute as @e[tag=this_entity,limit=1] run data modify entity @s data.default_transformation[14] set from entity @s transformation
 #execute as @e[tag=this_entity,limit=1] run data modify entity @s data.default_transformation[15] set from entity @s transformation
 
-scoreboard players set @e[tag=this_entity,limit=1] FurniturePoseX 0
-scoreboard players set @e[tag=this_entity,limit=1] FurniturePoseY 0
-scoreboard players set @e[tag=this_entity,limit=1] FurniturePoseZ 0
+execute as @e[tag=this_entity,limit=1] unless entity @s[scores={FurniturePoseX=-1800..1800}] run scoreboard players set @s FurniturePoseX 0
+execute as @e[tag=this_entity,limit=1] unless entity @s[scores={FurniturePoseY=-1800..1800}] run scoreboard players set @s FurniturePoseY 0
+execute as @e[tag=this_entity,limit=1] unless entity @s[scores={FurniturePoseZ=-1800..1800}] run scoreboard players set @s FurniturePoseZ 0
 execute if data storage luigis_mansion:data furniture.roll store result score @e[tag=this_entity,limit=1] FurniturePoseZ run data get storage luigis_mansion:data furniture.roll
 
 execute as @e[tag=this_entity,tag=requires_hitbox,scores={FurnitureSizeRadius=1..},limit=1] run scoreboard players operation #furniture FurnitureSizeRadius = @s FurnitureSizeRadius

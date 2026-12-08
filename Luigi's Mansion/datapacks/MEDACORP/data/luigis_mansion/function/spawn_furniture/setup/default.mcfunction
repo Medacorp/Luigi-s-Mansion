@@ -35,7 +35,6 @@ execute if entity @e[tag=this_entity,tag=poster,limit=1] run function luigis_man
 execute if entity @e[tag=this_entity,tag=curtain,limit=1] run function luigis_mansion:spawn_furniture/setup/curtain
 execute if entity @e[tag=this_entity,tag=instrument,limit=1] run function luigis_mansion:spawn_furniture/setup/instrument
 function luigis_mansion:spawn_furniture/setup/room
-execute if entity @e[tag=this_entity,tag=room_clear_chest,limit=1] run function luigis_mansion:spawn_furniture/setup/room_clear_chest
 function luigis_mansion:spawn_furniture/setup/tags
 function luigis_mansion:spawn_furniture/setup/position
 function luigis_mansion:spawn_furniture/setup/optimize_entity_search

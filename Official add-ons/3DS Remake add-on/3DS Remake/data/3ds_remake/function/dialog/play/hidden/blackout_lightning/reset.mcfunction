@@ -15,8 +15,6 @@ execute if score #hidden_room Ticking matches 1 run function #3ds_remake:room/hi
 execute if score #conservatory Ticking matches 1 run function #3ds_remake:room/hidden/conservatory/turn_lights/off
 execute if score #dining_room Ticking matches 1 run function #3ds_remake:room/hidden/dining_room/turn_lights/off
 execute if score #kitchen Ticking matches 1 run function #3ds_remake:room/hidden/kitchen/turn_lights/off
-execute if score #boneyard Ticking matches 1 run function #3ds_remake:room/hidden/boneyard/turn_lights/off
-execute if score #graveyard Ticking matches 1 run function #3ds_remake:room/hidden/graveyard/turn_lights/off
 execute if score #courtyard Ticking matches 1 run function #3ds_remake:room/hidden/courtyard/turn_lights/off
 execute if score #rec_room Ticking matches 1 run function #3ds_remake:room/hidden/rec_room/turn_lights/off
 execute if score #hallway_8 Ticking matches 1 run function #3ds_remake:room/hidden/hallway_8/turn_lights/off
@@ -52,7 +50,3 @@ execute if score #guest_room Ticking matches 1 run function #3ds_remake:room/hid
 execute if score #the_artists_studio Ticking matches 1 run function #3ds_remake:room/hidden/the_artists_studio/turn_lights/off
 execute if score #secret_altar Ticking matches 1 run function #3ds_remake:room/hidden/secret_altar/turn_lights/off
 tag @e[tag=toad] add remove_from_existence
-execute at @e[tag=room_clear_chest] run fill ~ ~0.4 ~ ~ ~2.4 ~ minecraft:air replace minecraft:light_gray_stained_glass
-tag @e[tag=room_clear_chest] add remove_from_existence
-tag @e[x=755.0,y=11,z=8.5,distance=..0.7,tag=furniture,tag=door,limit=1] add unopenable
-tag @e[x=755.0,y=11,z=9.5,distance=..0.7,tag=furniture,tag=door,limit=1] add unopenable
