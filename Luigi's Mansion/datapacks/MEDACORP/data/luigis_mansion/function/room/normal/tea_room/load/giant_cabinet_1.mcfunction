@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:34,loot_chance:{namespace:"luigis_mansion",id:"m50"},searchable:["interact","vacuum"],can_hide_boo:1b,shake_animation:["interact","vacuum"],sound:{namespace:"luigis_mansion",id:"heavy_generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/if_only_theres_cookies"}}
+execute positioned 643 20 -31 rotated -180 0 run function luigis_mansion:spawn_furniture/giant_cabinet

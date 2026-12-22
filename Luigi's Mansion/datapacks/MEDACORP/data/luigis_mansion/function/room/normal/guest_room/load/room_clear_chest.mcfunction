@@ -3,7 +3,7 @@ execute unless data storage luigis_mansion:data current_state.luigis_mansion.cur
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["guest_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.contents set from storage luigis_mansion:data current_state.luigis_mansion.current_data.loot_collections.furniture.portrait_ghost_room_clear
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["guest_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
 execute if block 742 21 -52 minecraft:redstone_lamp run data modify storage luigis_mansion:data furniture merge value {roll:-1800,tags:["flip_cutscene"]}
-execute if block 742 21 -52 minecraft:redstone_lamp positioned 741 27 -49 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/green
+execute if block 742 21 -52 minecraft:redstone_lamp positioned 741 27 -49 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/green
 execute if block 742 21 -52 minecraft:redstone_lamp run setblock 741 26 -49 minecraft:light_gray_stained_glass
-execute unless block 742 21 -52 minecraft:redstone_lamp positioned 741 20 -49 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/green
+execute unless block 742 21 -52 minecraft:redstone_lamp positioned 741 20 -49 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/green
 execute unless block 742 21 -52 minecraft:redstone_lamp run setblock 741 20 -49 minecraft:light_gray_stained_glass

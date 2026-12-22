@@ -1,5 +1,5 @@
 #Remove "old_slots" after converting the furniture
-execute if entity @s[scores={Room=3}] run data modify storage luigis_mansion:data room set value {fallback_room:4,name:"parlor",old_slots:3}
+execute if entity @s[scores={Room=3}] run data modify storage luigis_mansion:data room set value {fallback_room:4,name:"parlor",old_slots:2}
 execute if entity @s[scores={Room=4}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"anteroom",old_slots:0}
 execute if entity @s[scores={Room=5}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"wardrobe_room",old_slots:4}
 execute if entity @s[scores={Room=7}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"hallway_2",old_slots:0}
@@ -17,11 +17,11 @@ execute if entity @s[scores={Room=22}] run data modify storage luigis_mansion:da
 execute if entity @s[scores={Room=23}] run data modify storage luigis_mansion:data room set value {fallback_room:26,name:"butlers_room",old_slots:2}
 execute if entity @s[scores={Room=24}] run data modify storage luigis_mansion:data room set value {fallback_room:26,name:"hidden_room",old_slots:0}
 execute if entity @s[scores={Room=25}] run data modify storage luigis_mansion:data room set value {fallback_room:26,name:"conservatory",old_slots:2}
-execute if entity @s[scores={Room=26}] run data modify storage luigis_mansion:data room set value {fallback_room:27,name:"dining_room",old_slots:12}
+execute if entity @s[scores={Room=26}] run data modify storage luigis_mansion:data room set value {fallback_room:27,name:"dining_room",old_slots:10}
 execute if entity @s[scores={Room=27}] run data modify storage luigis_mansion:data room set value {fallback_room:26,name:"kitchen",old_slots:2}
 execute if entity @s[scores={Room=32}] run data modify storage luigis_mansion:data room set value {fallback_room:26,name:"rec_room",old_slots:4}
 #Removed 3 chairs: -3 on old slots until they're made real furniture
-execute if entity @s[scores={Room=34}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"tea_room",old_slots:8}
+execute if entity @s[scores={Room=34}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"tea_room",old_slots:6}
 execute if entity @s[scores={Room=35}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"hallway_9",old_slots:0}
 execute if entity @s[scores={Room=36}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"hallway_10",old_slots:0}
 execute if entity @s[scores={Room=37}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"hallway_11",old_slots:0}

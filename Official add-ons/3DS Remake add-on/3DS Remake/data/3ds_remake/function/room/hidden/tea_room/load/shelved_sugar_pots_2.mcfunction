@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:34,searchable:["interact","vacuum"],shake_animation:["interact","vacuum"],sound:{namespace:"luigis_mansion",id:"ceramic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/give_that_quick_vacuuming"}}
+execute positioned 643 23.0625 -60 rotated 0 0 run function luigis_mansion:spawn_furniture/shelved/sugar_pots/left_open

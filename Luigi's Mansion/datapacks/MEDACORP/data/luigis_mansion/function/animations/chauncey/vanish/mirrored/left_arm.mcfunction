@@ -41,6 +41,5 @@ execute if entity @s[scores={AnimationProgress=39}] positioned ^-0.25 ^ ^ rotate
 teleport @s[scores={AnimationProgress=40..}] ^ ^2 ^
 scoreboard players set @s[scores={AnimationProgress=1}] AnimationRotationZ -900
 scoreboard players add @s[scores={AnimationProgress=1..30}] AnimationRotationZ 30
-execute unless data storage luigis_mansion:data ghost{tags:["big"]} if data storage luigis_mansion:data ghost{tags:["has_equipment"]} run data modify entity @s[scores={AnimationProgress=1}] item merge from entity @s item.components."minecraft:custom_data".model_data.equipment
-execute if data storage luigis_mansion:data ghost{tags:["big","has_equipment"]} run data modify entity @s[scores={AnimationProgress=1}] item merge from entity @s item.components."minecraft:custom_data".model_data.big_equipment
+execute if score #mirrored Selected matches 1 if data storage luigis_mansion:data ghost{tags:["has_equipment"]} run data modify entity @s[scores={AnimationProgress=1}] item merge from entity @s item.components."minecraft:custom_data".model_data.equipment
 scoreboard players set @s[scores={AnimationProgress=120}] AnimationProgress 0

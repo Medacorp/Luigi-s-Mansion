@@ -9216,6 +9216,15 @@
         ],
         "subtitle": "luigis_mansion:subtitles.furniture.chandelier.stop"
     },
+    "furniture.china_cabinet": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/china_cabinet",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
     "furniture.clock.coo_coo": {
         "sounds": [
             {
@@ -9539,6 +9548,15 @@
             }
         ],
         "subtitle": "luigis_mansion:subtitles.furniture.fire.extinguish"
+    },
+    "furniture.giant_cabinet": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/giant_cabinet",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
     },
     "furniture.hide_and_seek_box": {
         "sounds": [

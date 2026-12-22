@@ -10,5 +10,5 @@ teleport @s[scores={AnimationProgress=13}] ~ ~0.016 ~
 teleport @s[scores={AnimationProgress=14}] ~ ~0.008 ~
 scoreboard players set @s[scores={AnimationProgress=1}] AnimationRotationY 150
 scoreboard players add @s[scores={AnimationProgress=1..7}] AnimationRotationX 20
-scoreboard players remove @s[scores={AnimationProgress=9..14}] AnimationRotationX 20
+scoreboard players remove @s[scores={AnimationProgress=9..15}] AnimationRotationX 20
 scoreboard players set @s[scores={AnimationProgress=16}] AnimationProgress 0

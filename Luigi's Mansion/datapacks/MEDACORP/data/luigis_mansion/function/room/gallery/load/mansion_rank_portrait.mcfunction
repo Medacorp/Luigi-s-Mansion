@@ -1,2 +1,2 @@
 data modify storage luigis_mansion:data furniture set value {room:-4,searchable:["interact"],no_dust:1b,interact_animation:{namespace:"luigis_mansion",id:"inspect"}}
-execute positioned 768 79.5 -16.0 rotated -180 0 run function luigis_mansion:spawn_furniture/mansion_rank_portrait
+execute positioned 768 79.5 -16.0 rotated -180 0 run function luigis_mansion:spawn_furniture/portrait/mansion_rank

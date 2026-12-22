@@ -2,7 +2,7 @@ $execute unless data storage luigis_mansion:data current_state.luigis_mansion.cu
 data modify storage luigis_mansion:data furniture set value {room:-3,tags:["this_portrait","portrificationized_portrait","move_with_area","applied_dialog_effects"],animation:{namespace:"luigis_mansion",id:"fall",frozen:1b},gallery_portrait:{x:0,y:0,z:0,x_rotation:0,y_rotation:0}}
 $execute if data storage luigis_mansion:data dialogs[0].portraits.new[{namespace:"$(namespace)",id:"$(id)"}] run data modify storage luigis_mansion:data furniture.tags append value "suspended"
 $execute unless data storage luigis_mansion:data dialogs[0].portraits.new[{namespace:"$(namespace)",id:"$(id)"}] run data modify storage luigis_mansion:data furniture.tags append value "done_animating"
-$execute positioned ~ ~$(up) ~$(left) rotated -90 0 run function $(namespace):spawn_furniture/gallery_portrait/$(id)
+$execute positioned ~ ~$(up) ~$(left) rotated -90 0 run function $(namespace):spawn_furniture/portrait/gallery/$(id)
 data modify entity @e[tag=this_portrait,limit=1] data.entity set value {namespace:"luigis_mansion",id:"portrificationized_portrait"}
 $execute if data storage luigis_mansion:data dialogs[0].portraits.new[{namespace:"$(namespace)",id:"$(id)"}] as @e[tag=this_portrait,limit=1] at @s run teleport @s ~ ~10 ~
 $execute if data storage luigis_mansion:data dialogs[0].portraits.new[{namespace:"$(namespace)",id:"$(id)"}] unless score #first_area Time matches 1 run scoreboard players operation #first_area Time = #area Time

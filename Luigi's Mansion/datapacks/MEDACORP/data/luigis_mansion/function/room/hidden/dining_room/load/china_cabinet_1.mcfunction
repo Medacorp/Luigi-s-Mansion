@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:26,searchable:["interact","vacuum"],can_hide_boo:1b,shake_animation:["interact","vacuum"],sound:{namespace:"luigis_mansion",id:"heavy_generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/always_wanted_one_of_these"}}
+execute positioned 699.75 11 -37 rotated -90 0 run function luigis_mansion:spawn_furniture/cabinet/china/left_hinge

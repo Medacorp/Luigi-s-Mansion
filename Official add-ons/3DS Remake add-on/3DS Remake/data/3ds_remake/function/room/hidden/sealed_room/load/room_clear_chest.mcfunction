@@ -2,4 +2,4 @@ data modify storage luigis_mansion:data furniture set value {room:66,searchable:
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{obtained_keys:["sitting_room"]} run data modify storage luigis_mansion:data furniture.loot set value {contents:[{name:{namespace:"luigis_mansion",id:"item/key {door:'sitting_room'}"},variables:{rotation:[-90.0f,0.0f]}}]}
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["sealed_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "sealed_room_room_clear_chest"
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["sealed_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
-execute positioned 698 21 -73 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/small_blue
+execute positioned 698 21 -73 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/small_blue

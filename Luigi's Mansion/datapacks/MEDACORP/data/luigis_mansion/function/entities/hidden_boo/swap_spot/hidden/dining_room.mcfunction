@@ -1,7 +1,3 @@
-#Closet 2
-summon minecraft:marker 699 11 -19 {Tags:["choice","hide_option"]}
-#Closet 1
-summon minecraft:marker 699 11 -37 {Tags:["choice","hide_option"]}
 #Chair 1
 summon minecraft:marker 702 11 -34 {Tags:["choice","hide_option"]}
 #Chair 2

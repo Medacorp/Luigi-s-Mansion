@@ -3,5 +3,5 @@ execute unless data storage luigis_mansion:data current_state.luigis_mansion.cur
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["wardrobe_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "wardrobe_room_room_clear_chest"
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["wardrobe_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data.technical_data{caught_grimmly:1b} run data modify storage luigis_mansion:data furniture.tags append value "always_present"
-execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:1b} positioned 682 20 -54 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/small_blue
+execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{blackout:1b} positioned 682 20 -54 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/small_blue
 data remove storage luigis_mansion:data furniture

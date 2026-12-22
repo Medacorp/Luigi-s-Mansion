@@ -1,0 +1,4 @@
+data modify storage luigis_mansion:data furniture set value {room:34,searchable:["interact","vacuum"],can_hide_boo:1b,shake_animation:["interact","vacuum"],sound:{namespace:"luigis_mansion",id:"heavy_generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/if_only_theres_cookies"}}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["tea_room_giant_cabinet_2"]} run data modify storage luigis_mansion:data furniture.loot set value {name:"tea_room_giant_cabinet_2"}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["tea_room_giant_cabinet_2"]} run data modify storage luigis_mansion:data furniture.loot.contents set from storage luigis_mansion:data current_state.luigis_mansion.current_data.loot_collections.furniture.red_ruby
+execute positioned 643 20 75 rotated -180 0 run function luigis_mansion:spawn_furniture/giant_cabinet

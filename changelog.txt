@@ -1,11 +1,15 @@
 ???:
-* Updated to 26.4
+* Updated to 26.4.1
 * Added valves to the training room
 * Added fade-in for room clear chests
 * Added fake wall search and scan result
 * Added scan result indicating a Boo is hiding in the scanned furniture
 * Added the following furniture models:
+** China cabinets
+** Giant cabinets
 ** Mace armor
+** Plate stands
+** Shelved sugar pots
 ** Spear armor
 * Added some missing Luigi sounds
 * Added remaining Poltergust sounds
@@ -24,16 +28,24 @@
 ** The vulnerable condition no longer contains looking away
 ** If they once vanished, they do their spinning behavior, which was missing entirely
 * Changed hidden Boos to also get spawned in dark rooms; they can only be scanned by the Game Boy Horror
+* Changed some models:
+** Haunted plates
+** (Wooden triple candelabra with) tea sets
+** Haunted vases (white)
 * Changed frozen pipe room sewer to be slipery
 * Changed training room lamps to furniture, like the boneyard and graveyard lamps; lights in the training room are now off in non-0 waves rather than manually setting them off
 * Changed room clear chests to always be present, generate their own block, rather than having to do it manually, and gave them their own furniture type ("room clear chest")
 * Changed furniture to spawn dust if attempted loot spawning resulted in no actual spawns
+* Changed furniture spawn function names to group together similar furniture such as lamps and tables
 * Changed (3DS Remake) gold dummy ghosts to behave like they do in the original game
+* Fixed E. Gadd's flutter animation didn't loop legs properly
 * Fixed plural string of 0 ghosts in training room didn't trigger
 * Fixed default pose of rocking chairs wasn't applied
+* Fixed Chauncey's big form didn't change model data during animations
 * Fixed bats didn't have purple inside on wings and ears, regardless of color
 * Fixed subtitles for Floating Whirlindas were gramatically inaccurate
 * Fixed washroom and courtyard Toads has a scan result, when they shouldn't have
+* Fixed room clear loot dropper in fortune tellers room spams dust
 * Fixed tea room lamp couldn't manually be interacted with
 * Fixed frozen unicorn statues has wrong scan message
 * Fixed (3DS Remake) training room design was unchanged

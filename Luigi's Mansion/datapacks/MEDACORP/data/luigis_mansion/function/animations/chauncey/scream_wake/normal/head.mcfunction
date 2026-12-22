@@ -28,12 +28,8 @@ scoreboard players add @s[scores={AnimationProgress=6..15}] AnimationRotationX 5
 scoreboard players remove @s[scores={AnimationProgress=16..25}] AnimationRotationX 50
 scoreboard players add @s[scores={AnimationProgress=26..35}] AnimationRotationX 70
 scoreboard players remove @s[scores={AnimationProgress=36..40}] AnimationRotationX 70
-execute unless data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=6}] item merge from entity @s item.components."minecraft:custom_data".model_data.screaming
-execute unless data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=20}] item merge from entity @s item.components."minecraft:custom_data".model_data.default
-execute unless data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=26}] item merge from entity @s item.components."minecraft:custom_data".model_data.screaming
-execute unless data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=40}] item merge from entity @s item.components."minecraft:custom_data".model_data.default
-execute if data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=6}] item merge from entity @s item.components."minecraft:custom_data".model_data.big_screaming
-execute if data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=20}] item merge from entity @s item.components."minecraft:custom_data".model_data.big
-execute if data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=26}] item merge from entity @s item.components."minecraft:custom_data".model_data.big_screaming
-execute if data storage luigis_mansion:data ghost{tags:["big"]} run data modify entity @s[scores={AnimationProgress=40}] item merge from entity @s item.components."minecraft:custom_data".model_data.big
+data modify entity @s[scores={AnimationProgress=6}] item merge from entity @s item.components."minecraft:custom_data".model_data.screaming
+data modify entity @s[scores={AnimationProgress=20}] item merge from entity @s item.components."minecraft:custom_data".model_data.default
+data modify entity @s[scores={AnimationProgress=26}] item merge from entity @s item.components."minecraft:custom_data".model_data.screaming
+data modify entity @s[scores={AnimationProgress=40}] item merge from entity @s item.components."minecraft:custom_data".model_data.default
 scoreboard players set @s[scores={AnimationProgress=40..}] AnimationProgress 0

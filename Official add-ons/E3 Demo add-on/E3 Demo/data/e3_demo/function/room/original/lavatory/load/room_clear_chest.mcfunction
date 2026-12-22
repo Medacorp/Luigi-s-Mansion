@@ -4,4 +4,4 @@ execute unless data storage luigis_mansion:data current_state.luigis_mansion.cur
 scoreboard players reset #temp Time
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["lavatory_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "lavatory_room_clear_chest"
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["lavatory_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
-execute positioned 664 12 44 rotated -90 0 run function e3_demo:spawn_furniture/room_clear_chest
+execute positioned 664 12 44 rotated -90 0 run function e3_demo:spawn_furniture/chest/room_clear

@@ -2,4 +2,4 @@ data modify storage luigis_mansion:data furniture set value {room:21,particles:"
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data.obtained_items{fire_element_medal:1b} run data modify storage luigis_mansion:data furniture.loot set value {contents:[{name:{namespace:"luigis_mansion",id:"item/fire_element_medal"},variables:{rotation:[0.0f,0.0f]}}]}
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["mirror_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "mirror_room_room_clear_chest"
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["mirror_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
-execute positioned 741 11 64 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/red
+execute positioned 741 11 64 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/red

@@ -2,4 +2,4 @@ data modify storage luigis_mansion:data furniture set value {room:29,particles:"
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{obtained_keys:["courtyard"]} run data modify storage luigis_mansion:data furniture.loot set value {contents:[{name:{namespace:"luigis_mansion",id:"item/club_key {door:'courtyard'}"},variables:{rotation:[-50.0f,0.0f]}}]}
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["graveyard_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.name set value "graveyard_room_clear_chest"
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["graveyard_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
-execute positioned 656 102 46 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/gold
+execute positioned 656 102 46 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/gold

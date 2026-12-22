@@ -9,7 +9,7 @@ scoreboard players set @e[tag=this_entity,limit=1] FurnitureLightLeft 0
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureLightUp -8
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureLightForward 0
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureLightStrength 15
-function luigis_mansion:spawn_furniture/setup/pose
+function luigis_mansion:spawn_furniture/setup/transformation
 function luigis_mansion:spawn_furniture/setup/scan_result
 function luigis_mansion:spawn_furniture/setup/animation
 function luigis_mansion:spawn_furniture/setup/no_ai

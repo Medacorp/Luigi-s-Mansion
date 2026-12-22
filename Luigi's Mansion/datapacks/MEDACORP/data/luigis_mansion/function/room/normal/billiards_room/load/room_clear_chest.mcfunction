@@ -2,4 +2,4 @@ data modify storage luigis_mansion:data furniture set value {room:47,particles:"
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["billiards_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot set value {name:"billiards_room_room_clear_chest"}
 execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["billiards_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture.loot.contents set from storage luigis_mansion:data current_state.luigis_mansion.current_data.loot_collections.furniture.portrait_ghost_room_clear
 execute if data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["billiards_room_room_clear_chest"]} run data modify storage luigis_mansion:data furniture merge value {searched:1b,no_search_animation:1b}
-execute positioned 682 11 82 rotated -90 0 run function luigis_mansion:spawn_furniture/room_clear_chest/green
+execute positioned 682 11 82 rotated -90 0 run function luigis_mansion:spawn_furniture/chest/room_clear/green
