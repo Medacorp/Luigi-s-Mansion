@@ -6,6 +6,7 @@ scoreboard players set @e[tag=this_entity,limit=1] FurnitureSizeHeight 26
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureDustUp 10
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureContentUp 10
 scoreboard players set @e[tag=this_entity,limit=1] FurnitureGhostForward 9
+scoreboard players set @e[tag=this_entity,limit=1] FurnitureSearch 20
 function luigis_mansion:spawn_furniture/setup/default
 tag @e[tag=this_entity,limit=1] remove this_entity
 data remove storage luigis_mansion:data furniture

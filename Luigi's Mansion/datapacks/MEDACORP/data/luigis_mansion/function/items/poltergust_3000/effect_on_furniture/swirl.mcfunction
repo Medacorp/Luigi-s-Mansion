@@ -9,8 +9,8 @@ scoreboard players operation #temp3 Time = @s FurnitureRotationDefault
 scoreboard players operation #temp4 Time = @s FurnitureRotationDefault
 scoreboard players remove #temp3 Time 45
 scoreboard players add #temp4 Time 45
-execute if score #temp Time > @s FurnitureRotationDefault unless score #temp2 Time > @s FurnitureRotationDefault if score #temp2 Time > #temp3 Time if score #temp2 Time < #temp4 Time run scoreboard players remove @s FurnitureSpins 1
-execute if score #temp Time < @s FurnitureRotationDefault unless score #temp2 Time < @s FurnitureRotationDefault if score #temp2 Time > #temp3 Time if score #temp2 Time < #temp4 Time run scoreboard players add @s FurnitureSpins 1
+execute if score #temp Time > @s FurnitureRotationDefault unless score #temp2 Time > @s FurnitureRotationDefault if score #temp2 Time > #temp3 Time if score #temp2 Time < #temp4 Time run scoreboard players remove @s FurnitureSpins 20
+execute if score #temp Time < @s FurnitureRotationDefault unless score #temp2 Time < @s FurnitureRotationDefault if score #temp2 Time > #temp3 Time if score #temp2 Time < #temp4 Time run scoreboard players add @s FurnitureSpins 20
 scoreboard players reset #temp Time
 scoreboard players reset #temp2 Time
 scoreboard players reset #temp3 Time

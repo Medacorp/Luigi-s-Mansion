@@ -1,5 +1,5 @@
 scoreboard players operation @s FurnitureVacuum = @s FurnitureSpins
-execute if score @s FurnitureVacuum matches ..-1 run scoreboard players add @s FurnitureVacuum 1
+execute if score @s FurnitureVacuum matches ..-1 run scoreboard players add @s FurnitureVacuum 20
 execute if score @s FurnitureVacuum matches ..-1 run scoreboard players operation @s FurnitureVacuum *= #-1 Constants
 
 execute if score @s[tag=in_vacuum,tag=shaken_by_vacuum] FurnitureVacuum >= @s FurnitureSearch run scoreboard players operation @s SearcherID = @e[tag=same_room,tag=vacuuming_me,sort=nearest,limit=1] ID

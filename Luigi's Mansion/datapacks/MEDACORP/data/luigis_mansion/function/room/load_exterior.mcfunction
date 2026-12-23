@@ -1,4 +1,6 @@
 execute if score #exterior Ticking matches 1 run function luigis_mansion:room/exterior/reset/unload
+$tag @s[nbt=!{Dimension:"$(namespace):exterior/$(id)"},scores={Room=0}] remove loaded_chunks
+$scoreboard players set @s[nbt=!{Dimension:"$(namespace):exterior/$(id)"},scores={Room=0}] LoadedChunks 0
 $execute in $(namespace):exterior/$(id) run data modify storage luigis_mansion:data loaded_exterior set value {namespace:"$(namespace)",id:"$(id)"}
 $execute unless data storage luigis_mansion:data loaded_exterior{namespace:"$(namespace)",id:"$(id)"} if score #debug_messages Selected matches 1.. run tellraw @a {type:"translatable",translate:"luigis_mansion:message.debug.format",color:"white",with:[{type:"translatable",translate:"luigis_mansion:message.debug",color:"gold"},{type:"translatable",translate:"luigis_mansion:message.debug.unknown_exterior",color:"red",with:[{type:"text",text:"$(namespace)"},{type:"text",text:"$(id)"}]}]}
 $execute as @a[scores={Room=0}] at @s unless dimension $(namespace):exterior/$(id) run function luigis_mansion:room/exterior/warp with storage luigis_mansion:data loaded_exterior

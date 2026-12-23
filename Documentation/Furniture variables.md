@@ -3,7 +3,7 @@ Furniture spawning takes certain variables, they are classified and listed below
 ```
 furniture:{
     // Display and sound
-    roll: -1800 //The furniture's default roll in degrees*10.
+    roll: -1800 //The furniture's default roll in degrees*10. Default = 0.
     no_long_shake:1b, //When set disables the long shaking animation from manual search. Default = 0b.
     no_short_shake:1b, //When set disables the short shaking animation from manual search. Default = 0b.
     no_visual_shake:1b, //When set disables the shaking animations visually; sound will still play. Default = 0b.
@@ -20,14 +20,13 @@ furniture:{
         
     //search details
     type:{ //Overwrites the default furniture type of this furniture. The defaults may be different for furniture's initial type.
-        value:"<type>", //Required if type is present, what type to use. Allowed types (both original to change and value to change to): delayed, fan, generic, rolling, swinging, swirling.
+        value:"<type>", //Required if type is present, what type to use. Allowed types (both original to change and value to change to): appproach, delayed, fan, generic, ghost_art, rocking_chair, rocking_horse, rolling, swinging, swirling.
         search_value:X, //Optional, what search value is needed.
-            * For delayed, it's how long the poltergust must be used. Default = 20.
             * For fan, it's the spinning speed in tenths of degrees (positive values only) per tick this fan needs to have in order to be searched. Default = 1000.
-            * For generic, it's how long the poltergust must be used. Default = 20.
-            * For rolling it's how long the poltergust must be used. Default = 20.
             * For swinging the angle in degrees*10. Default = 100.
-            * For swirling the amount of spins it needs to have made. Default = 5.
+            * For swirling the amount of spins it needs to have made*20. Default = 100.
+            * For everything else, it's how long the poltergust must be used. Default = 20.
+            * This also affects the time searchable method's duration; the default values all match 1 second before loot spawns (in case of delayed, 1 second before it shakes)
         turn_speed:0, //Optional if value is "fan", the speed at which this fan turns in tenths of degrees (positive values only) per tick. Default = 0.
         turn_left:0b //Optional if value is "fan", whether the fan turns left rather than right. Default = 0b.
     },
@@ -35,7 +34,7 @@ furniture:{
     shake_animation:["<method>"], //Sets what method can result in the furniture shaking. Methods: interact, vacuum, dust, fire, water, ice. Default = none.
     searched:1b, //When set the furniture should spawn triggering its searched animation. Default = 0b.
     no_search_animation:1b, //When set the furniture has no search animation at all (eg on a chest doesn't open it). If set alongside searched, the furniture spawns in the searched state, skipping the animation. Default = 0b.
-    must_face:1b, //When set requires the player to face the opposite direction compared to this furniture (with 90 degree total range) in other to manually search it. Default = 0b.
+    must_face:1b, //When set requires the player to face the opposite direction compared to this furniture (with 90 degree total range) in other to search it with interact. Default = 0b.
     cannot_search_when_open:1b, //When set prevents the furniture from searching again if it has been opened. If set alongside searched, makes loot drop immedietly on spawn. Default = 0b.
     
     //search result
@@ -52,12 +51,12 @@ furniture:{
     scan_result: //Result from GBH scan. Has several formats and behaviors. Any value provided prevents GBH scan from passing through.
         * { //Dialog as a result from GBH scan. Gooigi scan always results in the "3ds_remake:scan/gooigi" dialog if the ID starts with "scan/scanner/".
             namespace:"luigis_mansion", //Namespace of the dialog
-            id:"scan/scanner/1" //ID of the dialog
+            id:"scan/scanner/huh" //ID of the dialog
         },
         * { //Wind warping to the specified location when stepping in front of this furniture when scanned.
-            x:X, //X position to warp to, can be relative and local too
-            y:X, //Y position to warp to, can be relative and local too
-            z:X, //Z position to warp to, can be relative and local too
+            x:X, //X position to warp to, can be relative and local too (then it's left)
+            y:X, //Y position to warp to, can be relative and local too (then it's up)
+            z:X, //Z position to warp to, can be relative and local too (then it's forward)
             yaw:X, //The y rotation the player gets upon warping, can be relative
             pitch:X, //The x rotation the player gets upon warping, can be relative
             forward:X, //The amount of blocks in front of this furniture's position the warping will take place
@@ -136,8 +135,8 @@ furniture:{
         left_hinge:1b, //If the hinge is on the left of the door itself (your right when facing it). Default = 0b.
         push:1b, //If the door is pushed open, rather than pulled. Default = 0b.
         blocked:1b, //How the door is blocked, 0b = not, 1b = blockade, 2b = area blockade, 3b = barricade, 4b = double barricade, 5b = uninteractable. Default = 0b.
-        burning:"extinguish_kitchen_door", //Only if the door is burning, the save data field to write on extinguish. If it's already written, the door won't burn. Default = none.
-        key:"parlor", //What key this door needs. Default = none.
+        burning:"extinguish_kitchen_door", //Only if the door is burning, the save data field to write on extinguish. If it's already written, the door won't burn. An empty string will always spawn the door burning. Default = none.
+        key:"parlor", //What key this door needs. Empty string always makes the door locked, only allowing unlocking with the debug option. Default = none.
         key_model: {}, //The item components for the key to use. Value merges with default. Default = {"minecraft:item_model":"luigis_mansion:key","minecraft:custom_model_data":{strings:["default"]}}.
         go_through_command:"<command>", //A command this door needs to run at the moment of warping the player as the player. If door is uninteractable (blocked:5b), trying to open it runs this immedietly. Default = none.
         other_end:{ //Coordinates of the door on the other side to trigger opening animation for; does not affect warping. Default = none.

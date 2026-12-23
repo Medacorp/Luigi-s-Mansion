@@ -20,10 +20,10 @@ execute as @a[tag=this_player,limit=1,tag=game_boy_horror_menu] run function lui
 tag @e[tag=door,tag=same_room] remove freeze_animation
 
 tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_selected
-tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_off
-execute if score #dialog Dialog matches 236..316 run tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_selected
-execute if score #dialog Dialog matches 236..316 run tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_off
+tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_selected
+tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_off
 execute if score #dialog Dialog matches 1 run tag @a[tag=same_room,tag=!this_player] add camera
+execute if score #dialog Dialog matches 1 run function luigis_mansion:room/exterior/open_gate
 execute if score #dialog Dialog matches 1 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"755 89.9375 8.0 90 0"}
 execute if score #dialog Dialog matches 1 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/animation/set/none
 execute if score #dialog Dialog matches 2 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/animation/set/leaving_the_lab
@@ -37,7 +37,6 @@ execute if score #dialog Dialog matches 81..125 as @a[tag=same_room] run functio
 execute if score #dialog Dialog matches 25 run summon minecraft:lightning_bolt 690 100 76
 execute if score #dialog Dialog matches 54 run summon minecraft:lightning_bolt 694 100 -65
 execute if score #dialog Dialog matches 1..125 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"^ ^ ^0.05"}
-execute if score #dialog Dialog matches 125 run function luigis_mansion:room/exterior/open_gate
 execute if score #dialog Dialog matches 126 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"741 94 8.0 90 0"}
 execute if score #dialog Dialog matches 126..165 as @a[tag=same_room] run function luigis_mansion:entities/player/camera/execute {execute:"positioned 765.0 93.3 21.5 facing entity @e[tag=luigi,tag=this_player,limit=1] feet rotated ~ ~-10",teleport:"~ ~ ~ ~ ~"}
 execute if score #dialog Dialog matches 126..165 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"^ ^ ^0.05"}
@@ -57,6 +56,7 @@ execute if score #dialog Dialog matches 236..360 as @a[tag=same_room] run functi
 execute if score #dialog Dialog matches 250 run data modify entity @e[tag=door,tag=same_room,tag=creacking_door,limit=1] data.animation set value {namespace:"luigis_mansion",id:"crack_open"}
 execute if score #dialog Dialog matches 255..274 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"~ ~ ~-0.025"}
 execute if score #dialog Dialog matches 318 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/make_sound/simple {sound:"luigis_mansion:item.flashlight.on"}
+execute if score #dialog Dialog matches 361 if data storage luigis_mansion:data current_state if data storage luigis_mansion:data dialogs[0].opening run tag @a[tag=this_player,limit=1] add first_entrance
 execute if score #dialog Dialog matches 361 as @a[tag=same_room] run function luigis_mansion:entities/player/camera/reset
 execute if score #dialog Dialog matches 361 run tag @a[tag=same_room] remove camera
 execute if score #dialog Dialog matches 361 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/animation/set/none

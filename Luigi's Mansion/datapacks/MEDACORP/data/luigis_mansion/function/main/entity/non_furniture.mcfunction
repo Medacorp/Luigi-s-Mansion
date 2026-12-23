@@ -8,6 +8,7 @@ execute if entity @s[tag=!debug_entity] if score #debug_entities Selected matche
 
 execute if entity @s[type=minecraft:item] run function luigis_mansion:main/items
 
+data modify storage luigis_mansion:data temp set from entity @s Pos
 execute at @s run teleport @s ~0.001 ~ ~0.001
 execute store result score @s PositionIntX run data get entity @s Pos[0]
 execute store result score @s PositionIntY run data get entity @s Pos[1] 100
@@ -19,4 +20,5 @@ execute store result score @s PositionX run data get entity @s Pos[0] 10
 execute store result score @s PositionY run data get entity @s Pos[1] 10
 execute store result score @s PositionZ run data get entity @s Pos[2] 10
 scoreboard players operation @s PositionY += @s EntityYOffset
-execute at @s run teleport @s ~-0.001 ~ ~-0.001
+data modify entity @s Pos set from storage luigis_mansion:data temp
+data remove storage luigis_mansion:data temp

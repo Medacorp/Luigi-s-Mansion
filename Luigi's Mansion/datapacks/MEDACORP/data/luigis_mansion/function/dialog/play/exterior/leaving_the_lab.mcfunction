@@ -21,10 +21,8 @@ data modify storage luigis_mansion:data entity set value {room:0,animation:{name
 execute if loaded 787 90 15 positioned 787 89.9375 15 unless entity @e[tag=e_gadd,distance=..1,limit=1] rotated 100 0 run function luigis_mansion:spawn_entities/e_gadd
 data remove storage luigis_mansion:data entity
 
-tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_selected
-tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_off
-execute if score #dialog Dialog matches 236..316 run tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_selected
-execute if score #dialog Dialog matches 236..316 run tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_off
+tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_selected
+tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_off
 execute if score #dialog Dialog matches 1 run tag @a[tag=same_room,tag=!this_player] add camera
 execute if score #dialog Dialog matches 1 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/move/teleport {teleport:"781 89.9375 8.0 90 0"}
 execute if score #dialog Dialog matches 1 as @e[tag=luigi,tag=this_player,limit=1] run function luigis_mansion:entities/luigi/animation/set/none

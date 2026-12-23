@@ -1,0 +1,1 @@
+data modify storage luigis_mansion:data current_state.luigis_mansion.current_data.technical_data merge value {$(burning_flag):1b}
