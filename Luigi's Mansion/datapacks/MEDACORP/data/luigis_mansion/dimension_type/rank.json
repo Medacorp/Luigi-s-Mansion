@@ -9,7 +9,8 @@
         "minecraft:visual/sky_color": 8434175,
         "minecraft:visual/sky_light_color": "#ffffff",
         "minecraft:visual/sky_light_factor": 1.0,
-        "minecraft:visual/ambient_light_color": "#060606"
+        "minecraft:visual/ambient_light_color": "#060606",
+        "minecraft:visual/has_sky_occluder": true
     },
     "has_ender_dragon_fight": false,
 	"has_skylight": true,

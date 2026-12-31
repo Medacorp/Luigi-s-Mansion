@@ -4,13 +4,19 @@
 * Added fade-in for room clear chests
 * Added fake wall search and scan result
 * Added scan result indicating a Boo is hiding in the scanned furniture
+** This only works for modeled furniture
 * Added the following furniture models:
+** Books
 ** China cabinets
+** Clothes
+** Clothes bars
+** Clothes racks
 ** Giant cabinets
 ** Mace armor
 ** Plate stands
 ** Shelved sugar pots
 ** Spear armor
+** Wardrobes
 * Added some missing Luigi sounds
 * Added remaining Poltergust sounds
 * Added Sir Weston's ice sounds
@@ -34,6 +40,7 @@
 ** (Wooden triple candelabra with) tea sets
 ** Haunted vases (white)
 * Changed frozen pipe room sewer to be slipery
+* Changed debugging spawns to also list position and rotation given to the spawn function
 * Changed training room lamps to furniture, like the boneyard and graveyard lamps; lights in the training room are now off in non-0 waves rather than manually setting them off
 * Changed room clear chests to always be present, generate their own block, rather than having to do it manually, and gave them their own furniture type ("room clear chest")
 * Changed furniture to spawn dust if attempted loot spawning resulted in no actual spawns
@@ -42,6 +49,7 @@
 * Fixed flashlight leaves light behind under very precise conditions which were met during the opening cutscene
 * Fixed E. Gadd's flutter animation didn't loop legs properly
 * Fixed plural string of 0 ghosts in training room didn't trigger
+* Fixed swigning furniture had some rotation left after swinging
 * Fixed default pose of rocking chairs wasn't applied
 * Fixed Chauncey's big form didn't change model data during animations
 * Fixed bats didn't have purple inside on wings and ears, regardless of color
@@ -49,7 +57,7 @@
 * Fixed washroom and courtyard Toads has a scan result, when they shouldn't have
 * Fixed room clear loot dropper in fortune tellers room spams dust
 * Fixed tea room lamp couldn't manually be interacted with
-* Fixed frozen unicorn statues has wrong scan message
+* Fixed frozen unicorn statues had wrong scan message
 * Fixed (3DS Remake) training room design was unchanged
 * Fixed (3DS Remake) string of 0 ghosts in training room was incorrect; it's actually unchanged from GCN
 * Fixed (3DS Remake) master bedroom 4th wall portrait images weren't swapped
@@ -58,13 +66,16 @@
 * Fixed (3DS Remake) breaker switch required interacting; this is the only approach furniture that doesn't
 * Fixed (3DS Remake) table mounted clocks didn't shake from poltergust before activation
 * Fixed (3DS Remake) Gooigi couldn't actually revive
+* Fixed (3DS Remake) amiibos didn't get disabled during portrait battles
 * Fixed (3DS Remake) death during portrait battles wasn't handled correctly
 * Fixed (E3 Demo) creating a new game with the E3 Demo enabled broke the opening cutscene
-* Fixed (E3 Demo) creating a new game with the E3 Demo enabled broke the opening cutscene
 * Removed ball room 4th wall chairs interactions
-* Removed tea room table interactions, except for scanning
+* Removed butlers room ironing table poltergust interaction
+* Removed dining room table poltergust interaction
+* Removed tea room table poltergust interaction
 * Removed billiards room billiard table poltergust interaction
 * Removed ceramics studio chair poltergust interaction
+* Removed (3DS Remake) tea room table manual interactions as well (it can be searched in GCN, not 3DS)
 * Removed (E3 Demo) crows in the mansion exterior
 
 v3.10:

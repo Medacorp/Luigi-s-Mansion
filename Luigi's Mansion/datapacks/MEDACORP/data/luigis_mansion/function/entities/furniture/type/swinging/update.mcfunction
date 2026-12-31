@@ -59,6 +59,7 @@ scoreboard players operation #w Time -= #z Time
 scoreboard players set #temp Time 1
 scoreboard players set #temp2 Time 0
 function luigis_mansion:entities/furniture/type/swinging/square_root
+execute unless entity @s[scores={FurnitureXOrigin=-1800..1800}] unless entity @s[scores={FurnitureZOrigin=-1800..1800}] run data modify storage luigis_mansion:data rotation set value [0.0f,0.0f,0.0f,1.0f]
 execute store result storage luigis_mansion:data rotation[3] float 0.001 run scoreboard players get #temp2 Time
 data modify entity @s transformation.left_rotation set from storage luigis_mansion:data rotation
 data remove storage luigis_mansion:data rotation

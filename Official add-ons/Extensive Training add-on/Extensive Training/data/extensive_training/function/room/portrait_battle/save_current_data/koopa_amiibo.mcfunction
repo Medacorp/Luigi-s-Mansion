@@ -1,0 +1,2 @@
+execute store result storage luigis_mansion:data current_state.3ds_remake.loaded_mansion.settings.koopa_amiibo int 1 run scoreboard players get #koopa_amiibo Selected
+scoreboard players set #koopa_amiibo Selected 0

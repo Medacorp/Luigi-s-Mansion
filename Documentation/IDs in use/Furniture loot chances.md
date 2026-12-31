@@ -2,11 +2,11 @@ The health threshold is halved for Gooigi and if no searcher is found the first 
 
 ```
 ID                                | Defined | Small Heart   | Big Heart | Poison Mushroom | Health Threshold | IDs Used
-INVALID OR NOT SET                | 100%    |               |           |                 |                  |
 luigis_mansion:big_heart          |         |               | 100%      |                 |                  |
 luigis_mansion:d25_m20_p5         | 25%     | 20% (moving)  |           | 5%              |                  | luigis_mansion:moving_heart, luigis_mansion:poison_mushroom
 luigis_mansion:d50_m10_p5         | 50%     | 10% (moving)  |           | 5%              |                  | luigis_mansion:moving_heart, luigis_mansion:poison_mushroom
 luigis_mansion:d50_m10_p10        | 50%     | 10% (moving)  |           | 10%             |                  | luigis_mansion:moving_heart, luigis_mansion:poison_mushroom
+luigis_mansion:defined            | 100%    |               |           |                 |                  |
 luigis_mansion:h10_p10            |         | 10%           |           | 10%             |                  | luigis_mansion:small_heart, luigis_mansion:poison_mushroom
 luigis_mansion:h10_p20            |         | 10%           |           | 20%             |                  | luigis_mansion:small_heart, luigis_mansion:poison_mushroom
 luigis_mansion:h15                |         | 15%           |           |                 |                  | luigis_mansion:small_heart

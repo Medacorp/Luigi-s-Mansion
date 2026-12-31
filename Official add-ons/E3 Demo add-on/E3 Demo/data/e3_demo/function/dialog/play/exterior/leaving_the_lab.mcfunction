@@ -19,7 +19,6 @@ scoreboard players reset @a[tag=this_player,limit=1] WarpTime
 execute as @a[tag=this_player,limit=1,tag=game_boy_horror_menu] run function luigis_mansion:selection_menu/game_boy_horror/exit
 tag @e[tag=door,tag=same_room] remove freeze_animation
 
-tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_selected
 tag @e[tag=luigi,tag=this_player,limit=1] remove flashlight_selected
 tag @e[tag=luigi,tag=this_player,limit=1] add flashlight_off
 execute if score #dialog Dialog matches 1 run tag @a[tag=same_room,tag=!this_player] add camera

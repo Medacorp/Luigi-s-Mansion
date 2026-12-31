@@ -1,0 +1,4 @@
+data modify storage luigis_mansion:data furniture set value {room:8,searchable:["interact","vacuum"],shake_animation:["interact","vacuum"],sound:{namespace:"luigis_mansion",id:"generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/wonder_how_old_this_is"}}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["study_book_1"]} run data modify storage luigis_mansion:data furniture.loot set value {name:"study_book_1"}
+execute unless data storage luigis_mansion:data current_state.luigis_mansion.current_data{money_spawned:["study_book_1"]} run data modify storage luigis_mansion:data furniture.loot.contents set from storage luigis_mansion:data current_state.luigis_mansion.current_data.loot_collections.furniture.10_bills
+execute positioned 707 21 49 rotated -75 0 run function luigis_mansion:spawn_furniture/book/red/right_to_left

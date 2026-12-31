@@ -1,0 +1,2 @@
+execute store result storage luigis_mansion:data current_state.3ds_remake.loaded_mansion.settings.e_gadd_amiibo int 1 run scoreboard players get #e_gadd_amiibo Selected
+scoreboard players set #e_gadd_amiibo Selected 0

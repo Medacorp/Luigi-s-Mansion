@@ -19,11 +19,9 @@ scoreboard players reset #temp6 Time
 scoreboard players operation @s LastRoom = @s Room
 execute at @s as @a[tag=!same_room] run function luigis_mansion:entities/luigi/move/execute {execute:"positioned ~ ~ ~",teleport:"~ ~ ~"}
 
-#Remove loot
-execute as @e run data remove entity @s data.loot_chances
+# Remove ghost death loot
 execute as @e run data remove entity @s data.loot_storage.drop_at_0
 execute as @e run data remove entity @s data.loot_storage.capture
-execute as @e run data remove entity @s data.loot
 tag @e[tag=pearl_dropper] remove pearl_dropper
 # Remove wind warp and furniture dust
 execute as @e[tag=furniture,tag=!no_dust] if data entity @s data.scan_result.x run data modify entity @s data.scan_result set value ""

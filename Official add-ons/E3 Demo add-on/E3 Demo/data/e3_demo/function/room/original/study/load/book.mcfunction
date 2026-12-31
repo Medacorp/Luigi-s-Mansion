@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:8,shake_animation:["interact","vacuum"],no_dust:1b,searched:1b,no_search_animation:1b,sound:{namespace:"luigis_mansion",id:"generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/wonder_how_old_this_is"}}
+execute positioned 707 21 48 rotated 90 0 run function luigis_mansion:spawn_furniture/book/red/right_to_left

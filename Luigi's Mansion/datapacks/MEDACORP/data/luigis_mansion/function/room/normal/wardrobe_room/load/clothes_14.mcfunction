@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:5,no_ai:1b,animation:{freeze:1b},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/full_of_moth_holes"}}
+execute positioned 686.9075 23.064 64.71 rotated 90 0 run function luigis_mansion:spawn_furniture/clothes/pink_qipao/left_hook

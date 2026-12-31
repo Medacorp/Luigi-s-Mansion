@@ -1,7 +1,7 @@
 #Remove "old_slots" after converting the furniture
 execute if entity @s[scores={Room=3}] run data modify storage luigis_mansion:data room set value {fallback_room:4,name:"parlor",old_slots:2}
 execute if entity @s[scores={Room=4}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"anteroom",old_slots:0}
-execute if entity @s[scores={Room=5}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"wardrobe_room",old_slots:4}
+execute if entity @s[scores={Room=5}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"wardrobe_room",old_slots:1}
 execute if entity @s[scores={Room=7}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"hallway_2",old_slots:0}
 execute if entity @s[scores={Room=8}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"study",old_slots:4}
 execute if entity @s[scores={Room=9}] run data modify storage luigis_mansion:data room set value {fallback_room:3,name:"master_bedroom",old_slots:2}

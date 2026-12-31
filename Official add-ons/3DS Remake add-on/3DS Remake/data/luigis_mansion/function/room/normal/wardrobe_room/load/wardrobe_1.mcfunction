@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:5,searchable:["interact","vacuum"],shake_animation:["interact","vacuum"],can_hide_boo:1b,sound:{namespace:"luigis_mansion",id:"generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/not_open_without_asking"}}
+execute positioned 679.05 20 73.75 rotated -120 0 run function 3ds_remake:spawn_furniture/wardrobe/dress_qipao

@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:6,shake_animation:["interact","vacuum"],no_dust:1b,sound:{namespace:"luigis_mansion",id:"heavy_generic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/whats_this_an_antique"}}
+execute positioned 685.3 111 54.85 rotated -120 0 run function e3_demo:spawn_furniture/wardrobe

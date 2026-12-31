@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:5,searchable:["vacuum"],shake_animation:["interact","vacuum"],no_visual_shake:1b,no_long_shake:1b,sound:{namespace:"luigis_mansion",id:"ceramic"},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/looks_comfortable"}}
+execute positioned 678.344 23.031 69.0 rotated -90 0 run function 3ds_remake:spawn_furniture/clothes/female/left_tilted

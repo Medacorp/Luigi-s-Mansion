@@ -42,4 +42,6 @@ execute as @e[tag=this_entity,nbt={data:{furniture_type:"fan"}},limit=1] run sco
 tag @e[tag=this_entity,nbt=!{data:{furniture_type:"fan"}},limit=1] remove turn_left
 execute if data storage luigis_mansion:data furniture.type{turn_left:0b} as @e[tag=this_entity,nbt={data:{furniture_type:"fan"}},limit=1] run tag @s remove turn_left
 execute if data storage luigis_mansion:data furniture.type{turn_left:1b} as @e[tag=this_entity,nbt={data:{furniture_type:"fan"}},limit=1] run tag @s add turn_left
+execute if data storage luigis_mansion:data furniture.type{is_clothes:0b} as @e[tag=this_entity,nbt={data:{furniture_type:"swinging"}},limit=1] run tag @s remove clothes
+execute if data storage luigis_mansion:data furniture.type{is_clothes:1b} as @e[tag=this_entity,nbt={data:{furniture_type:"swinging"}},limit=1] run tag @s add clothes
 tag @e[tag=this_entity,limit=1] remove overwrite_allowed

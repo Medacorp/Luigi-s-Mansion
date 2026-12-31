@@ -2,8 +2,6 @@
     "values": [
         "e3_demo:room/original/study/reset/unload",
         "#e3_demo:room/original/study/turn_lights/off",
-        "e3_demo:room/original/study/reset/book_1",
-        "e3_demo:room/original/study/reset/book_2",
         "e3_demo:room/original/study/reset/bookshelf_1",
         "e3_demo:room/original/study/reset/bookshelf_2",
         "e3_demo:room/original/study/reset/bookshelf_3",

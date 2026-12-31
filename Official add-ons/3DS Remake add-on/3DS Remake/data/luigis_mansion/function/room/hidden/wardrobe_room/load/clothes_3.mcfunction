@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:5,no_ai:1b,animation:{freeze:1b},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/full_of_moth_holes"}}
+execute positioned 686.9075 22.561 -54.8835 rotated 90 0 run function 3ds_remake:spawn_furniture/clothes/blue_soldier/right_hook

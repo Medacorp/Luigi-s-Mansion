@@ -9139,6 +9139,15 @@
         ],
         "subtitle": "luigis_mansion:subtitles.furniture.boo_hatch"
     },
+    "furniture.book": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/book",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
     "furniture.breaker_switch": {
         "sounds": [
             {
@@ -10038,6 +10047,15 @@
         "sounds": [
             {
                 "name": "luigis_mansion:furniture/valve/turn",
+                "stream": false
+            }
+        ],
+        "subtitle": "luigis_mansion:subtitles.furniture.search.open"
+    },
+    "furniture.wardrobe": {
+        "sounds": [
+            {
+                "name": "luigis_mansion:furniture/wardrobe",
                 "stream": false
             }
         ],

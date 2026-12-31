@@ -1,0 +1,2 @@
+execute store result storage luigis_mansion:data current_state.3ds_remake.loaded_mansion.settings.toad_amiibo int 1 run scoreboard players get #toad_amiibo Selected
+scoreboard players set #toad_amiibo Selected 0

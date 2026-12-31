@@ -1,0 +1,2 @@
+data modify storage luigis_mansion:data furniture set value {room:5,no_ai:1b,animation:{freeze:1b},scan_result:{namespace:"luigis_mansion",id:"scan/scanner/full_of_moth_holes"}}
+execute positioned 686.9075 22.561 -56.1165 rotated 90 0 run function luigis_mansion:spawn_furniture/clothes/white_shirt/right_hook

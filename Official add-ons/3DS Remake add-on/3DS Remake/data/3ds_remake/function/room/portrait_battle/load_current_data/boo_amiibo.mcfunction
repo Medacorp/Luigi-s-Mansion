@@ -1,0 +1,1 @@
+execute store result score #boo_amiibo Selected run data get storage luigis_mansion:data current_state.3ds_remake.loaded_mansion.settings.boo_amiibo

@@ -20,15 +20,16 @@ furniture:{
         
     //search details
     type:{ //Overwrites the default furniture type of this furniture. The defaults may be different for furniture's initial type.
-        value:"<type>", //Required if type is present, what type to use. Allowed types (both original to change and value to change to): appproach, delayed, fan, generic, ghost_art, rocking_chair, rocking_horse, rolling, swinging, swirling.
+        value:"<type>", //Required if type is present, what type to use. Allowed types (both original value and value to change to): appproach, delayed, fan, generic, ghost_art, rocking_chair, rocking_horse, rolling, swinging, swirling.
         search_value:X, //Optional, what search value is needed.
             * For fan, it's the spinning speed in tenths of degrees (positive values only) per tick this fan needs to have in order to be searched. Default = 1000.
             * For swinging the angle in degrees*10. Default = 100.
             * For swirling the amount of spins it needs to have made*20. Default = 100.
             * For everything else, it's how long the poltergust must be used. Default = 20.
             * This also affects the time searchable method's duration; the default values all match 1 second before loot spawns (in case of delayed, 1 second before it shakes)
-        turn_speed:0, //Optional if value is "fan", the speed at which this fan turns in tenths of degrees (positive values only) per tick. Default = 0.
-        turn_left:0b //Optional if value is "fan", whether the fan turns left rather than right. Default = 0b.
+        turn_speed:0, //Optional; if value is "fan", the speed at which this fan turns in tenths of degrees (positive values only) per tick. Default = 0.
+        turn_left:0b, //Optional; if value is "fan", whether the fan turns left rather than right. Default = 0b.
+        is_clothes:0b //Optional; if value is "swinging", uses the clothes swinging sound rather than the default. Default = 0b.
     },
     searchable:["<method>"], //Sets what method can result in searching. If searchable by any of the expelling methods, vacuum and interact will NOT search, only open, and searching by expelling requires the furniture to be open. Methods: time(will search automatically), flashlight(special tag on shining, no auto-searching), interact, vacuum, dust, fire, water, ice. Default = none.
     shake_animation:["<method>"], //Sets what method can result in the furniture shaking. Methods: interact, vacuum, dust, fire, water, ice. Default = none.
@@ -44,7 +45,7 @@ furniture:{
     },
     loot_chance: { //The furniture loot chance ID to use. See IDs in use for valid IDs.
         namespace: "luigis_mansion", //The namespace of the furniture loot chance. Default = "luigis_mansion".
-        id: "health_dependent_1", //The ID of the furniture loot chance. Default = "null".
+        id: "health_dependent_1", //The ID of the furniture loot chance. Default = "defined".
     },
     search_command:"...", //Command to trigger on search. Runs as the furniture at the searcher (who's tagged "searcher"). Default = none.
     can_hide_boo:1b, //If this furniture is randomly selected by boos to hide in. Default = 0b.

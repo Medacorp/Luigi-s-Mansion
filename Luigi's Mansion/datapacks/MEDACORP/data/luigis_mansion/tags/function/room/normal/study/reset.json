@@ -2,8 +2,6 @@
     "values": [
         "luigis_mansion:room/normal/study/reset/unload",
         "#luigis_mansion:room/normal/study/turn_lights/off",
-        "luigis_mansion:room/normal/study/reset/book_1",
-        "luigis_mansion:room/normal/study/reset/book_2",
         "luigis_mansion:room/normal/study/reset/bookshelf_1",
         "luigis_mansion:room/normal/study/reset/bookshelf_2",
         "luigis_mansion:room/normal/study/reset/bookshelf_3",

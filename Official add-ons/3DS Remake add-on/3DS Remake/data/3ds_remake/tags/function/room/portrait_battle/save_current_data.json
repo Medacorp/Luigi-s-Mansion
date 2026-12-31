@@ -9,6 +9,10 @@
         "3ds_remake:room/portrait_battle/save_current_data/mirrored",
         "3ds_remake:room/portrait_battle/save_current_data/multiply_damage",
         "3ds_remake:room/portrait_battle/save_current_data/multiply_hurt",
-        "3ds_remake:room/portrait_battle/save_current_data/radar_type"
+        "3ds_remake:room/portrait_battle/save_current_data/radar_type",
+        "3ds_remake:room/portrait_battle/save_current_data/toad_amiibo",
+        "3ds_remake:room/portrait_battle/save_current_data/mario_amiibo",
+        "3ds_remake:room/portrait_battle/save_current_data/boo_amiibo",
+        "3ds_remake:room/portrait_battle/save_current_data/luigi_amiibo"
     ]
 }
