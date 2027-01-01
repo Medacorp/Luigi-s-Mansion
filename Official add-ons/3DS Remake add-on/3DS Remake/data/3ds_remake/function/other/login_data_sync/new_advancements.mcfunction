@@ -7,7 +7,7 @@ execute if entity @a[advancements={luigis_mansion:vanilla/clear_hidden_mansion=t
 execute if entity @a[advancements={luigis_mansion:vanilla/clear_hidden_mansion=false}] unless data storage luigis_mansion:data current_state.3ds_remake.trophy.master{done:1b} run advancement revoke @a only luigis_mansion:vanilla/unlock_hidden_mansion
 execute if data storage luigis_mansion:data current_state.luigis_mansion.high_scores[{data_index:0}] run advancement grant @a only 3ds_remake:3ds_remake/unlock_hidden_mansion
 execute if data storage luigis_mansion:data current_state.3ds_remake.trophy.hard{task_5:1b} run advancement grant @a only 3ds_remake:3ds_remake/clear_hidden_mansion
-execute if data storage luigis_mansion:data current_state.3ds_remake{unlocked_an_amiibo:1b} run advancement grant @a only 3ds_remake:amiibo/root
+execute if data storage luigis_mansion:data current_state.3ds_remake{unlocked_an_amiibo:1b} run advancement grant @a only 3ds_remake:3ds_remake/amiibo
 execute if data storage luigis_mansion:data current_state.3ds_remake.trophy.beginner{done:1b} run advancement grant @a only 3ds_remake:3ds_remake/amiibo/toad
 execute if data storage luigis_mansion:data current_state.3ds_remake.trophy.easy{done:1b} run advancement grant @a only 3ds_remake:3ds_remake/amiibo/mario
 execute if data storage luigis_mansion:data current_state.3ds_remake.trophy.normal{done:1b} run advancement grant @a only 3ds_remake:3ds_remake/amiibo/boo

@@ -24,7 +24,8 @@
 * Added furniture types to be overwritable to/from: approach, ghost_art, rocking_chair, rocking_horse
 * Added (3DS Remake) missing training room messages upon not catching first 2 ghosts
 * Added (3DS Remake) missing scan result changes compared to GCN
-* Added (3DS Remake) Biff Atlas' damage dealing with the weight, damage which doesn't exist in the GCN original
+* Added (3DS Remake) Biff Atlas' damage dealing with the weight; this doesn't exist in the GCN original
+* Added (3DS Remake) Gooigi portrait battle support with separate records; health record increases if sum of both players' health is improved
 * Changed text to color words like the original
 * Changed some dialog lines slightly
 * Changed Floating Whirlindas, they should now behave much more accurately to the original
@@ -51,6 +52,7 @@
 * Fixed plural string of 0 ghosts in training room didn't trigger
 * Fixed swigning furniture had some rotation left after swinging
 * Fixed default pose of rocking chairs wasn't applied
+* Fixed Game Boy Horror didn't list caught portrait ghosts
 * Fixed Chauncey's big form didn't change model data during animations
 * Fixed bats didn't have purple inside on wings and ears, regardless of color
 * Fixed subtitles for Floating Whirlindas were gramatically inaccurate
@@ -58,6 +60,8 @@
 * Fixed room clear loot dropper in fortune tellers room spams dust
 * Fixed tea room lamp couldn't manually be interacted with
 * Fixed frozen unicorn statues had wrong scan message
+* Fixed leaving during credits leaves the text displays behind, rather than deleting them when the exterior resets
+* Fixed (3DS Remake) login advancement synchronization function errors
 * Fixed (3DS Remake) training room design was unchanged
 * Fixed (3DS Remake) string of 0 ghosts in training room was incorrect; it's actually unchanged from GCN
 * Fixed (3DS Remake) master bedroom 4th wall portrait images weren't swapped
@@ -67,7 +71,9 @@
 * Fixed (3DS Remake) table mounted clocks didn't shake from poltergust before activation
 * Fixed (3DS Remake) Gooigi couldn't actually revive
 * Fixed (3DS Remake) amiibos didn't get disabled during portrait battles
+* Fixed (3DS Remake) portrait battles couldn't clear
 * Fixed (3DS Remake) death during portrait battles wasn't handled correctly
+* Fixed (3DS Remake) GCN hidden mansion clear didn't grant advancements
 * Fixed (E3 Demo) creating a new game with the E3 Demo enabled broke the opening cutscene
 * Removed ball room 4th wall chairs interactions
 * Removed butlers room ironing table poltergust interaction

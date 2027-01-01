@@ -1,1 +1,1 @@
-$execute if data storage 3ds_remake:data portrait_ghost[{mansion:{namespace:"$(namespace)",id:"$(id)"}}] run data modify storage 3ds_remake:data this_portrait_ghost set from storage 3ds_remake:data portrait_ghost[{mansion:{namespace:"$(namespace)",id:"$(id)"}}]
+$execute if data storage luigis_mansion:data portrait_ghost[{mansion:{namespace:"$(namespace)",id:"$(id)"}}] run data modify storage luigis_mansion:data this_portrait_ghost set from storage luigis_mansion:data portrait_ghost[{mansion:{namespace:"$(namespace)",id:"$(id)"}}]

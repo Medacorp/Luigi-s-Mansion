@@ -16,6 +16,7 @@ execute as @a[tag=same_room,tag=game_boy_horror_menu] run function luigis_mansio
 execute if score #dialog Dialog matches 1.. as @a[tag=same_room] run function luigis_mansion:entities/player/camera/teleport {teleport:"781 110 8.0 90 0"}
 execute if score #dialog Dialog matches 1 as @a[tag=same_room] run function luigis_mansion:other/music/set/force/silence
 execute if score #dialog Dialog matches 1 run summon minecraft:item_display 778 111 8.0 {Tags:["title_screen_logo"],billboard:"fixed",brightness:{block:15,sky:0},Rotation:[-90.0f,0.0f],item_display:"head",item:{id:"minecraft:diamond_pickaxe",count:1,components:{"minecraft:item_model":"luigis_mansion:title_logo"}},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[1.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],translation:[0.0f,0.0f,0.0f]}}
+execute if score #dialog Dialog matches 1 run scoreboard players set @e[tag=title_screen_logo,limit=1] Room 0
 execute if score #dialog Dialog matches 21.. as @a[tag=same_room] run function luigis_mansion:other/music/set/force/title_screen
 execute if score #dialog Dialog matches 21 run data modify entity @e[tag=title_screen_logo,limit=1] transformation.scale[1] set value 0.05f
 execute if score #dialog Dialog matches 22 run data modify entity @e[tag=title_screen_logo,limit=1] transformation.scale[1] set value 0.1f

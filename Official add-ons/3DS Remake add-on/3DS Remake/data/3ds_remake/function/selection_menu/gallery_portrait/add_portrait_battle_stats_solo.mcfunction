@@ -1,0 +1,38 @@
+execute store result score #temp Health run data get storage luigis_mansion:data portrait_battle.peaceful.health
+execute store result score #temp Time run data get storage luigis_mansion:data portrait_battle.peaceful.speed
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.difficulty.peaceful"}
+execute unless data storage luigis_mansion:data portrait_battle.peaceful run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.speed",with:[{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute unless data storage luigis_mansion:data portrait_battle.peaceful run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.health",with:[{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute if data storage luigis_mansion:data portrait_battle.peaceful run function 3ds_remake:selection_menu/gallery_portrait/add_portrait_battle_stats_played_solo
+scoreboard players reset #temp Health
+scoreboard players reset #temp Time
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {type:"text",text:""}
+
+execute store result score #temp Health run data get storage luigis_mansion:data portrait_battle.easy.health
+execute store result score #temp Time run data get storage luigis_mansion:data portrait_battle.easy.speed
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.difficulty.easy"}
+execute unless data storage luigis_mansion:data portrait_battle.easy run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.speed",with:[{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute unless data storage luigis_mansion:data portrait_battle.easy run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.health",with:[{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute if data storage luigis_mansion:data portrait_battle.easy run function 3ds_remake:selection_menu/gallery_portrait/add_portrait_battle_stats_played_solo
+scoreboard players reset #temp Health
+scoreboard players reset #temp Time
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {type:"text",text:""}
+
+execute store result score #temp Health run data get storage luigis_mansion:data portrait_battle.normal.health
+execute store result score #temp Time run data get storage luigis_mansion:data portrait_battle.normal.speed
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.difficulty.normal"}
+execute unless data storage luigis_mansion:data portrait_battle.normal run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.speed",with:[{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute unless data storage luigis_mansion:data portrait_battle.normal run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.health",with:[{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute if data storage luigis_mansion:data portrait_battle.normal run function 3ds_remake:selection_menu/gallery_portrait/add_portrait_battle_stats_played_solo
+scoreboard players reset #temp Health
+scoreboard players reset #temp Time
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {type:"text",text:""}
+
+execute store result score #temp Health run data get storage luigis_mansion:data portrait_battle.hard.health
+execute store result score #temp Time run data get storage luigis_mansion:data portrait_battle.hard.speed
+data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.difficulty.hard"}
+execute unless data storage luigis_mansion:data portrait_battle.hard run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.speed",with:[{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"},{type:"text",text:""},{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute unless data storage luigis_mansion:data portrait_battle.hard run data modify storage luigis_mansion:data menu_options.options[-1].components."minecraft:lore" append value {color:"white",italic:false,type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.results.health",with:[{type:"translatable",translate:"3ds_remake:item.menu.gallery_portrait.portrait_battle.not_done"}]}
+execute if data storage luigis_mansion:data portrait_battle.hard run function 3ds_remake:selection_menu/gallery_portrait/add_portrait_battle_stats_played_solo
+scoreboard players reset #temp Health
+scoreboard players reset #temp Time

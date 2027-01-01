@@ -1,1 +1,1 @@
-$data modify storage 3ds_remake:data portrait_battles set from storage luigis_mansion:data current_state.luigis_mansion.portrait_ghosts_defeated_in.$(namespace).$(id)
+$data modify storage luigis_mansion:data portrait_battles set from storage luigis_mansion:data current_state.luigis_mansion.portrait_ghosts_defeated_in.$(namespace).$(id)
